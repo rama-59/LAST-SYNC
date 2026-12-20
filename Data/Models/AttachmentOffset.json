@@ -1,0 +1,34 @@
+{
+  "data/models/characters/akai/akai.fbx|weapon": {
+    "socketBoneName": "mixamorig:RightHand",
+    "positionOffset": [0.0147734191, 0.0310596433, -0.0253808312],
+    "rotationEulerDegrees": [60.4691925, 79.245224, -31.0796738],
+    "uniformScale": 1,
+    "attachmentModelPath": "Data/Models/Guns/ak74m/AK74.fbx",
+    "inheritBodyScale": true
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|weapon": {
+    "socketBoneName": "mixamorig:RightHand",
+    "positionOffset": [0.00796, 0.15447, -0.01289],
+    "rotationEulerDegrees": [50.5, 107.26, 16.24],
+    "uniformScale": 1,
+    "attachmentModelPath": "Data/Models/Guns/ak74m/AK74.fbx",
+    "inheritBodyScale": false
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|weapon": {
+    "socketBoneName": "mixamorig:RightHand",
+    "positionOffset": [0, 0, 0],
+    "rotationEulerDegrees": [0, 0, 0],
+    "uniformScale": 1,
+    "attachmentModelPath": "Data/Models/Guns/ak74m/AK74.fbx",
+    "inheritBodyScale": true
+  },
+  "data/models/characters/swat/swat.fbx|weapon": {
+    "socketBoneName": "mixamorig:RightHand",
+    "positionOffset": [-4.01341793e-10, 0.0754342824, -0.0123374444],
+    "rotationEulerDegrees": [96.2779999, -36.0180016, -157.818649],
+    "uniformScale": 1,
+    "attachmentModelPath": "Data/Models/Guns/ak74m/AK74.fbx",
+    "inheritBodyScale": true
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "data/models/characters/akai/akai.fbx|weapon|aimidle": {
+    "clipName": "AimIdle",
+    "isVisible": true,
+    "attachmentModelPath": ""
+  },
+  "data/models/characters/akai/akai.fbx|weapon|aimwalk": {
+    "clipName": "AimWalk",
+    "isVisible": true,
+    "attachmentModelPath": ""
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|weapon|aimidle": {
+    "clipName": "AimIdle",
+    "isVisible": true,
+    "attachmentModelPath": "",
+    "leftPalmContact": [0, 0.08, -0.285]
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|weapon|aimrun": {
+    "clipName": "AimRun",
+    "leftPalmContact": [0, 0.08, -0.285],
+    "isVisible": true,
+    "attachmentModelPath": "",
+    "hasPoseOverride": true,
+    "socketBoneName": "mixamorig:RightHand",
+    "positionOffset": [0.01151, 0.14994, -0.01542],
+    "rotationEulerDegrees": [69.45, 72.43, -19.04],
+    "uniformScale": 1,
+    "inheritBodyScale": false
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|weapon|aimwalk": {
+    "clipName": "AimWalk",
+    "leftPalmContact": [0, 0.08, -0.285],
+    "isVisible": true,
+    "attachmentModelPath": "",
+    "hasPoseOverride": true,
+    "socketBoneName": "mixamorig:RightHand",
+    "positionOffset": [0.01183, 0.14937, -0.01509],
+    "rotationEulerDegrees": [72.43, 81.79, -9.91],
+    "uniformScale": 1,
+    "inheritBodyScale": false
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|weapon|aimwalkback": {
+    "clipName": "AimWalkBack",
+    "leftPalmContact": [0, 0.08, -0.285],
+    "isVisible": true,
+    "attachmentModelPath": "",
+    "hasPoseOverride": true,
+    "socketBoneName": "mixamorig:RightHand",
+    "positionOffset": [0.0134, 0.12765, -0.01559],
+    "rotationEulerDegrees": [11.17, -169.61, 77.63],
+    "uniformScale": 1,
+    "inheritBodyScale": false
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|weapon|aimwalkleft": {
+    "clipName": "AimWalkLeft",
+    "leftPalmContact": [0, 0.08, -0.285],
+    "isVisible": true,
+    "attachmentModelPath": "",
+    "hasPoseOverride": true,
+    "socketBoneName": "mixamorig:RightHand",
+    "positionOffset": [0.01037, 0.15173, -0.01558],
+    "rotationEulerDegrees": [63.11, 77.83, -14.05],
+    "uniformScale": 1,
+    "inheritBodyScale": false
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|weapon|aimwalkright": {
+    "clipName": "AimWalkRight",
+    "leftPalmContact": [0, 0.08, -0.285],
+    "isVisible": true,
+    "attachmentModelPath": "",
+    "hasPoseOverride": true,
+    "socketBoneName": "mixamorig:RightHand",
+    "positionOffset": [0.01015, 0.15209, -0.01509],
+    "rotationEulerDegrees": [62.53, 87.29, -4.69],
+    "uniformScale": 1,
+    "inheritBodyScale": false
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|weapon|aimidle": {
+    "clipName": "AimIdle",
+    "isVisible": true,
+    "attachmentModelPath": "Data/Models/Guns/ak74m/AK74.fbx",
+    "hasPoseOverride": true,
+    "socketBoneName": "mixamorig:RightHand",
+    "positionOffset": [0, 0, 0],
+    "rotationEulerDegrees": [0, 0, 0],
+    "uniformScale": 1,
+    "inheritBodyScale": true
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|weapon|idle": {
+    "clipName": "Idle",
+    "isVisible": false,
+    "attachmentModelPath": "Data/Models/Guns/ak74m/AK74.fbx",
+    "hasPoseOverride": true,
+    "socketBoneName": "mixamorig:RightHand",
+    "positionOffset": [0, 0, 0],
+    "rotationEulerDegrees": [0, 0, 0],
+    "uniformScale": 1,
+    "inheritBodyScale": true
+  }
+}

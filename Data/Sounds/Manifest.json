@@ -1,0 +1,740 @@
+{
+  "format": {
+    "container": "RIFF/WAVE",
+    "encoding": "PCM",
+    "sampleRateHz": 44100,
+    "channels": 1,
+    "bitsPerSample": 16
+  },
+  "provider": "効果音ラボ / SoundEffectLab",
+  "termsUrl": "https://soundeffect-lab.info/agreement/",
+  "licenseNoteJa": "ゲーム作品の効果音として利用可能。未加工・加工素材を単体で再配布したり、音を聴かせることが主目的の素材集として公開したりしない。",
+  "sourceManifest": "Artifacts/RealisticSounds/20260928/Audio/Manifest.json",
+  "processingJa": "既存の44.1 kHz/16 bit/モノラルのリアル系候補を指定区間で切り出し、区間の両端5 msを線形フェードし、指定ゲインと出力位置で合成。合成波形は16 bit PCMに丸める。",
+  "clips": [
+    {
+      "file": "fire.wav",
+      "purposeJa": "拳銃発砲",
+      "durationSeconds": 0.8,
+      "peakDbfs": -8.38,
+      "sha256": "9bbe452873b01cdffddf381b224321fef8c4d6aef34c0dc060529f00dab8f6fe",
+      "segments": [
+        {
+          "candidateId": "PistolFire",
+          "candidateFile": "PistolFire.wav",
+          "candidateSha256": "bf78af02034fa8f2214cd0645acc5568ddbabc53e43de378bcac5c0c9f00919e",
+          "candidateStartSeconds": 0,
+          "candidateEndSeconds": 0.8,
+          "outputOffsetSeconds": 0,
+          "gainDb": -3,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/battle2.html",
+              "title": "拳銃を撃つ",
+              "originalFile": "Originals/SoundEffectLab/handgun-firing1.mp3",
+              "originalSha256": "b887c660b493221d31b5abc0bd0cb4c772b7107091b33d8429e3dc2cf6df3269",
+              "convertedWav": "Wav/SoundEffectLab/handgun-firing1.wav",
+              "convertedSha256": "25fc3571f76e5048868231330c533e0f7a5cf8d01a55674ba5711652dc9736d1",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 1.25,
+              "gainDb": 0.0,
+              "offsetSeconds": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "impact_wall.wav",
+      "purposeJa": "壁への弾着を表す単発の跳弾",
+      "durationSeconds": 0.24,
+      "peakDbfs": -12.62,
+      "sha256": "8bbe9598fefd6e118a4699bf11b835c8ede53c3371bbbd8c05f220bc487d4b4d",
+      "segments": [
+        {
+          "candidateId": "Ricochet",
+          "candidateFile": "Ricochet.wav",
+          "candidateSha256": "f3a50a39df2c7e165fb412f7a7f3ca4d30ea2cff62399ae659797642053f9407",
+          "candidateStartSeconds": 0.12,
+          "candidateEndSeconds": 0.36,
+          "outputOffsetSeconds": 0,
+          "gainDb": -5,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/battle2.html",
+              "title": "銃撃戦の跳弾音",
+              "originalFile": "Originals/SoundEffectLab/bullets-bounce1.mp3",
+              "originalSha256": "65f653d9927d0572ed0cda0b8c4aac1a4a8bb5c21255fe38d3de99c094a40dde",
+              "convertedWav": "Wav/SoundEffectLab/bullets-bounce1.wav",
+              "convertedSha256": "8cc271ef2cb7c801fd6db4a7c0278a7102a741d1234119fd351683fffb121bb7",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 2.6,
+              "gainDb": 0.0,
+              "offsetSeconds": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "impact_player.wav",
+      "purposeJa": "プレイヤーへの打撃",
+      "durationSeconds": 0.4,
+      "peakDbfs": -9.25,
+      "sha256": "749e7a48cf75565979b17d1d19ca0a30b252422150ed5167cb81c68519759682",
+      "segments": [
+        {
+          "candidateId": "BodyImpact",
+          "candidateFile": "BodyImpact.wav",
+          "candidateSha256": "911cc945cb45b7e1446509bb98ec5b464de9799800553d76ccca3e1ab8749a5e",
+          "candidateStartSeconds": 0.02,
+          "candidateEndSeconds": 0.42,
+          "outputOffsetSeconds": 0,
+          "gainDb": -4,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/",
+              "title": "軽いパンチ2",
+              "originalFile": "Originals/SoundEffectLab/punch-light2.mp3",
+              "originalSha256": "230538833c983cd0753b48b40586037a0e2ffccc3565892b3893f93a6c9edd67",
+              "convertedWav": "Wav/SoundEffectLab/punch-light2.wav",
+              "convertedSha256": "b3c2958c1851352990d8d55a35aeba39d7f8d3fadab78c82f9a01f00c331a070",
+              "trimStartSeconds": 0.03,
+              "trimEndSeconds": 1.02,
+              "gainDb": 0.0,
+              "offsetSeconds": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "hit_confirm.wav",
+      "purposeJa": "命中通知に転用した薬莢の小さな金属音",
+      "durationSeconds": 0.14,
+      "peakDbfs": -21.31,
+      "sha256": "9669f0225349f09b1c1dd2a0073e003fefe7d72286c052fa58ba9fab6c5c50c5",
+      "segments": [
+        {
+          "candidateId": "ShellDrop",
+          "candidateFile": "ShellDrop.wav",
+          "candidateSha256": "95fe49d4ea9e5786f4c76f6571630bc87e791bc1d81f4859fb24c3cd562afc32",
+          "candidateStartSeconds": 0,
+          "candidateEndSeconds": 0.14,
+          "outputOffsetSeconds": 0,
+          "gainDb": -13,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/battle2.html",
+              "title": "薬莢1",
+              "originalFile": "Originals/SoundEffectLab/cartridge1.mp3",
+              "originalSha256": "3df173ebbddb789e5b7ee7f28d26d3b44ed1335526cebfe9a6ce1e15dd0a68d0",
+              "convertedWav": "Wav/SoundEffectLab/cartridge1.wav",
+              "convertedSha256": "b5e33ad24008314f99a6e7cd3b0c1604243df140cfc844875d5ef015a08433e9",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 1.1,
+              "gainDb": 0.0,
+              "offsetSeconds": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "kill_confirm.wav",
+      "purposeJa": "キル通知に転用した2回の薬莢の金属音",
+      "durationSeconds": 0.3,
+      "peakDbfs": -19.7,
+      "sha256": "282320073a4e40ec5d961da9bfed093381d4fb6452140f7f04b850eeac1a6135",
+      "segments": [
+        {
+          "candidateId": "ShellDrop",
+          "candidateFile": "ShellDrop.wav",
+          "candidateSha256": "95fe49d4ea9e5786f4c76f6571630bc87e791bc1d81f4859fb24c3cd562afc32",
+          "candidateStartSeconds": 0.29,
+          "candidateEndSeconds": 0.42,
+          "outputOffsetSeconds": 0,
+          "gainDb": -11,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/battle2.html",
+              "title": "薬莢1",
+              "originalFile": "Originals/SoundEffectLab/cartridge1.mp3",
+              "originalSha256": "3df173ebbddb789e5b7ee7f28d26d3b44ed1335526cebfe9a6ce1e15dd0a68d0",
+              "convertedWav": "Wav/SoundEffectLab/cartridge1.wav",
+              "convertedSha256": "b5e33ad24008314f99a6e7cd3b0c1604243df140cfc844875d5ef015a08433e9",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 1.1,
+              "gainDb": 0.0,
+              "offsetSeconds": 0.0
+            }
+          ]
+        },
+        {
+          "candidateId": "ShellDrop",
+          "candidateFile": "ShellDrop.wav",
+          "candidateSha256": "95fe49d4ea9e5786f4c76f6571630bc87e791bc1d81f4859fb24c3cd562afc32",
+          "candidateStartSeconds": 0.5,
+          "candidateEndSeconds": 0.65,
+          "outputOffsetSeconds": 0.15,
+          "gainDb": -12,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/battle2.html",
+              "title": "薬莢1",
+              "originalFile": "Originals/SoundEffectLab/cartridge1.mp3",
+              "originalSha256": "3df173ebbddb789e5b7ee7f28d26d3b44ed1335526cebfe9a6ce1e15dd0a68d0",
+              "convertedWav": "Wav/SoundEffectLab/cartridge1.wav",
+              "convertedSha256": "b5e33ad24008314f99a6e7cd3b0c1604243df140cfc844875d5ef015a08433e9",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 1.1,
+              "gainDb": 0.0,
+              "offsetSeconds": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "hurt.wav",
+      "purposeJa": "被弾時の衣擦れ",
+      "durationSeconds": 0.3,
+      "peakDbfs": -12.9,
+      "sha256": "2d9a046089d30d69299d9c3cce121f2b0fc60f39fee8cb62876f7f16844b338a",
+      "segments": [
+        {
+          "candidateId": "ClothMove",
+          "candidateFile": "ClothMove.wav",
+          "candidateSha256": "d5032fb032fffc1ecd03a7f8a2c32ba55d559dbb4717bad6c025b16fdad1d523",
+          "candidateStartSeconds": 0.04,
+          "candidateEndSeconds": 0.34,
+          "outputOffsetSeconds": 0,
+          "gainDb": -7,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/",
+              "title": "キックの衣擦れ2",
+              "originalFile": "Originals/SoundEffectLab/rubbing-clothes-kick2.mp3",
+              "originalSha256": "2de9ba2665659a07f7e8c9f84c430a888e64a7f761150742aa1af1c1ce50d371",
+              "convertedWav": "Wav/SoundEffectLab/rubbing-clothes-kick2.wav",
+              "convertedSha256": "b3044e2293adfcdfe3f0a89d89a81f3967c621f52d6b3cc6a42a1cafa4c52ca8",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 0.62,
+              "gainDb": 0.0,
+              "offsetSeconds": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "death.wav",
+      "purposeJa": "倒れる身体",
+      "durationSeconds": 0.67,
+      "peakDbfs": -10.85,
+      "sha256": "af4560e769ea9f743c7d1499c3b8b63429d3464b89e92789613cf42d23626729",
+      "segments": [
+        {
+          "candidateId": "BodyFall",
+          "candidateFile": "BodyFall.wav",
+          "candidateSha256": "53fdefd291737cfb61df862987def705f6317cc5152a0dc1689107adebe2a51d",
+          "candidateStartSeconds": 0,
+          "candidateEndSeconds": 0.67,
+          "outputOffsetSeconds": 0,
+          "gainDb": -2,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/",
+              "title": "倒れる",
+              "originalFile": "Originals/SoundEffectLab/real-down1.mp3",
+              "originalSha256": "4e07b02e34f0ee8d7bb28b8cdf0b9d85a6b0cf6c77a698e17b581e7356450127",
+              "convertedWav": "Wav/SoundEffectLab/real-down1.wav",
+              "convertedSha256": "cff3535fc01ca5378ac784fca621e4b4767d69845453cad19526cb9af1836850",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 0.67,
+              "gainDb": 0.0,
+              "offsetSeconds": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "reload.wav",
+      "purposeJa": "汎用的な弾倉操作",
+      "durationSeconds": 1.69,
+      "peakDbfs": -7.22,
+      "sha256": "0b3f4c1a43f92b5a20ef384444acef7cb2d7864bea200bab1a93f8815caac6fc",
+      "segments": [
+        {
+          "candidateId": "MagazineReload",
+          "candidateFile": "MagazineReload.wav",
+          "candidateSha256": "f8030ad1f82359572e31d51eab180a82b7b29265a0fc0f6e82d7413704cb7127",
+          "candidateStartSeconds": 0,
+          "candidateEndSeconds": 1.69,
+          "outputOffsetSeconds": 0,
+          "gainDb": 0,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/battle2.html",
+              "title": "サブマシンガンの弾倉を外す",
+              "originalFile": "Originals/SoundEffectLab/machinegun-magazine-remove1.mp3",
+              "originalSha256": "c845c95f984613eb95e8cfb5bb19baa22900a0f635c0755d17fb4e98add3e861",
+              "convertedWav": "Wav/SoundEffectLab/machinegun-magazine-remove1.wav",
+              "convertedSha256": "5c1dc40202c9222652764944bbf78f311e9bda438c866b9bb727cd22544908e2",
+              "trimStartSeconds": 0.01,
+              "trimEndSeconds": 0.46,
+              "gainDb": 0.0,
+              "offsetSeconds": 0.0
+            },
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/battle2.html",
+              "title": "サブマシンガンの弾倉をセット",
+              "originalFile": "Originals/SoundEffectLab/machinegun-magazine-set1.mp3",
+              "originalSha256": "9706c4d88b18f163f0b6f08e57418201692c4941fedb7af03a379bee3d70925b",
+              "convertedWav": "Wav/SoundEffectLab/machinegun-magazine-set1.wav",
+              "convertedSha256": "3eb5db6f7cbca501910958c0ecb6c263d914e17b477313e9dbcdce79eddc6dde",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 0.56,
+              "gainDb": 0.0,
+              "offsetSeconds": 0.55
+            },
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/battle2.html",
+              "title": "サブマシンガンのボルトリリース",
+              "originalFile": "Originals/SoundEffectLab/machinegun-slide1.mp3",
+              "originalSha256": "7cc047f49c823f6aea84118c4b5bfaad9dd02b863cf589e53f583f9dd0ac6412",
+              "convertedWav": "Wav/SoundEffectLab/machinegun-slide1.wav",
+              "convertedSha256": "38026118beed5300e592367e0e787232816fa278f641266446cec036400cc350",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 0.48,
+              "gainDb": 0.0,
+              "offsetSeconds": 1.21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "empty.wav",
+      "purposeJa": "弾切れの空撃ち",
+      "durationSeconds": 0.19,
+      "peakDbfs": -10.53,
+      "sha256": "dea40e5abf1449327a7113b2477bef34548a7c739246040183e3ef2a67108f7b",
+      "segments": [
+        {
+          "candidateId": "DryFire",
+          "candidateFile": "DryFire.wav",
+          "candidateSha256": "510cf2f9c9e101ffe5d0e728f70784eb1b7e179773eb96754a7729c81d27e465",
+          "candidateStartSeconds": 0,
+          "candidateEndSeconds": 0.19,
+          "outputOffsetSeconds": 0,
+          "gainDb": 0,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/battle2.html",
+              "title": "拳銃の弾切れ",
+              "originalFile": "Originals/SoundEffectLab/handgun-out-bullets1.mp3",
+              "originalSha256": "a81d1552b0c8455424d0f2eab28560a10a0fc2556efac6dbb81cf7e39b3488b9",
+              "convertedWav": "Wav/SoundEffectLab/handgun-out-bullets1.wav",
+              "convertedSha256": "aa55ee46c0c8ba3489d23be3af532003ead26aac850d90eec7cd47c4d6993fe5",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 0.19,
+              "gainDb": 0.0,
+              "offsetSeconds": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "jump.wav",
+      "purposeJa": "跳躍時の衣擦れ",
+      "durationSeconds": 0.24,
+      "peakDbfs": -12.9,
+      "sha256": "5df7d133f6d1eb46a6aeca0eb1e7edd12114a4a1315cb2429e7eb503533d8930",
+      "segments": [
+        {
+          "candidateId": "ClothMove",
+          "candidateFile": "ClothMove.wav",
+          "candidateSha256": "d5032fb032fffc1ecd03a7f8a2c32ba55d559dbb4717bad6c025b16fdad1d523",
+          "candidateStartSeconds": 0.04,
+          "candidateEndSeconds": 0.28,
+          "outputOffsetSeconds": 0,
+          "gainDb": -7,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/",
+              "title": "キックの衣擦れ2",
+              "originalFile": "Originals/SoundEffectLab/rubbing-clothes-kick2.mp3",
+              "originalSha256": "2de9ba2665659a07f7e8c9f84c430a888e64a7f761150742aa1af1c1ce50d371",
+              "convertedWav": "Wav/SoundEffectLab/rubbing-clothes-kick2.wav",
+              "convertedSha256": "b3044e2293adfcdfe3f0a89d89a81f3967c621f52d6b3cc6a42a1cafa4c52ca8",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 0.62,
+              "gainDb": 0.0,
+              "offsetSeconds": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "land.wav",
+      "purposeJa": "舗装路への着地",
+      "durationSeconds": 0.28,
+      "peakDbfs": -8.47,
+      "sha256": "b40f2adee761e78c833f781ab259527597a6be94ca5f6924555fa7ffb85a30d1",
+      "segments": [
+        {
+          "candidateId": "FootstepAsphaltB",
+          "candidateFile": "FootstepAsphaltB.wav",
+          "candidateSha256": "2f3404b92a05035142b3554cea05b87114edbca0b18b8fc9ac6583c9981b5e55",
+          "candidateStartSeconds": 0.02,
+          "candidateEndSeconds": 0.3,
+          "outputOffsetSeconds": 0,
+          "gainDb": -5,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/various/",
+              "title": "アスファルトの上を歩く1",
+              "originalFile": "Originals/SoundEffectLab/walk-asphalt1.mp3",
+              "originalSha256": "2fee9f47acbd58f70a43773954e644a19990f223ff856ebc6bf505425b2b9bed",
+              "convertedWav": "Wav/SoundEffectLab/walk-asphalt1.wav",
+              "convertedSha256": "b230e8b0846c99d3e5ff5f0142e4166262c06daff3920c76886aa533785f8283",
+              "trimStartSeconds": 12.93,
+              "trimEndSeconds": 13.48,
+              "gainDb": 3,
+              "offsetSeconds": 0.0
+            }
+          ]
+        },
+        {
+          "candidateId": "BodyFall",
+          "candidateFile": "BodyFall.wav",
+          "candidateSha256": "53fdefd291737cfb61df862987def705f6317cc5152a0dc1689107adebe2a51d",
+          "candidateStartSeconds": 0.02,
+          "candidateEndSeconds": 0.22,
+          "outputOffsetSeconds": 0,
+          "gainDb": -12,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/",
+              "title": "倒れる",
+              "originalFile": "Originals/SoundEffectLab/real-down1.mp3",
+              "originalSha256": "4e07b02e34f0ee8d7bb28b8cdf0b9d85a6b0cf6c77a698e17b581e7356450127",
+              "convertedWav": "Wav/SoundEffectLab/real-down1.wav",
+              "convertedSha256": "cff3535fc01ca5378ac784fca621e4b4767d69845453cad19526cb9af1836850",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 0.67,
+              "gainDb": 0.0,
+              "offsetSeconds": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "footstep_a.wav",
+      "purposeJa": "舗装路の1歩A",
+      "durationSeconds": 0.56,
+      "peakDbfs": -8.43,
+      "sha256": "92871f802d1983a98035f1bf518114cb65721abbeb96ab94c1503a17c15480ba",
+      "segments": [
+        {
+          "candidateId": "FootstepAsphaltA",
+          "candidateFile": "FootstepAsphaltA.wav",
+          "candidateSha256": "7ccc609376883d08093831c5dbbec1ee5537dcd251cf0d7e495fc236a43c232a",
+          "candidateStartSeconds": 0,
+          "candidateEndSeconds": 0.56,
+          "outputOffsetSeconds": 0,
+          "gainDb": 0,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/various/",
+              "title": "アスファルトの上を歩く1",
+              "originalFile": "Originals/SoundEffectLab/walk-asphalt1.mp3",
+              "originalSha256": "2fee9f47acbd58f70a43773954e644a19990f223ff856ebc6bf505425b2b9bed",
+              "convertedWav": "Wav/SoundEffectLab/walk-asphalt1.wav",
+              "convertedSha256": "b230e8b0846c99d3e5ff5f0142e4166262c06daff3920c76886aa533785f8283",
+              "trimStartSeconds": 12.22,
+              "trimEndSeconds": 12.78,
+              "gainDb": 3,
+              "offsetSeconds": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "footstep_b.wav",
+      "purposeJa": "舗装路の1歩B",
+      "durationSeconds": 0.55,
+      "peakDbfs": -8.18,
+      "sha256": "d4ba9bd9e604b750a1160f21ef14817f3b04a8e3ec48cf0cc1cfd3bc066b67e8",
+      "segments": [
+        {
+          "candidateId": "FootstepAsphaltB",
+          "candidateFile": "FootstepAsphaltB.wav",
+          "candidateSha256": "2f3404b92a05035142b3554cea05b87114edbca0b18b8fc9ac6583c9981b5e55",
+          "candidateStartSeconds": 0,
+          "candidateEndSeconds": 0.55,
+          "outputOffsetSeconds": 0,
+          "gainDb": -4,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/various/",
+              "title": "アスファルトの上を歩く1",
+              "originalFile": "Originals/SoundEffectLab/walk-asphalt1.mp3",
+              "originalSha256": "2fee9f47acbd58f70a43773954e644a19990f223ff856ebc6bf505425b2b9bed",
+              "convertedWav": "Wav/SoundEffectLab/walk-asphalt1.wav",
+              "convertedSha256": "b230e8b0846c99d3e5ff5f0142e4166262c06daff3920c76886aa533785f8283",
+              "trimStartSeconds": 12.93,
+              "trimEndSeconds": 13.48,
+              "gainDb": 3,
+              "offsetSeconds": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "match_start.wav",
+      "purposeJa": "試合開始通知に転用した機械音と金属音",
+      "durationSeconds": 0.26,
+      "peakDbfs": -16.31,
+      "sha256": "c7b6aec03a6f1155ae302f19e2d1257327710d7fcba8df3af3a6b0415c57905d",
+      "segments": [
+        {
+          "candidateId": "MechanicalClick",
+          "candidateFile": "MechanicalClick.wav",
+          "candidateSha256": "7e6fd759b080be8eb45b1d225607acfcedf98e2218110e13b0228ce68da22939",
+          "candidateStartSeconds": 0,
+          "candidateEndSeconds": 0.075,
+          "outputOffsetSeconds": 0,
+          "gainDb": -5,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/battle2.html",
+              "title": "拳銃の弾切れ",
+              "originalFile": "Originals/SoundEffectLab/handgun-out-bullets1.mp3",
+              "originalSha256": "a81d1552b0c8455424d0f2eab28560a10a0fc2556efac6dbb81cf7e39b3488b9",
+              "convertedWav": "Wav/SoundEffectLab/handgun-out-bullets1.wav",
+              "convertedSha256": "aa55ee46c0c8ba3489d23be3af532003ead26aac850d90eec7cd47c4d6993fe5",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 0.075,
+              "gainDb": -5,
+              "offsetSeconds": 0.0
+            }
+          ]
+        },
+        {
+          "candidateId": "ShellDrop",
+          "candidateFile": "ShellDrop.wav",
+          "candidateSha256": "95fe49d4ea9e5786f4c76f6571630bc87e791bc1d81f4859fb24c3cd562afc32",
+          "candidateStartSeconds": 0,
+          "candidateEndSeconds": 0.14,
+          "outputOffsetSeconds": 0.12,
+          "gainDb": -8,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/battle2.html",
+              "title": "薬莢1",
+              "originalFile": "Originals/SoundEffectLab/cartridge1.mp3",
+              "originalSha256": "3df173ebbddb789e5b7ee7f28d26d3b44ed1335526cebfe9a6ce1e15dd0a68d0",
+              "convertedWav": "Wav/SoundEffectLab/cartridge1.wav",
+              "convertedSha256": "b5e33ad24008314f99a6e7cd3b0c1604243df140cfc844875d5ef015a08433e9",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 1.1,
+              "gainDb": 0.0,
+              "offsetSeconds": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "match_end.wav",
+      "purposeJa": "試合終了通知に転用した2回の小さな金属音",
+      "durationSeconds": 0.44,
+      "peakDbfs": -21.7,
+      "sha256": "a20f127b3e10f64dabb3d9a1456b4ee060699f08f78f958b82935301ce4d2e82",
+      "segments": [
+        {
+          "candidateId": "ShellDrop",
+          "candidateFile": "ShellDrop.wav",
+          "candidateSha256": "95fe49d4ea9e5786f4c76f6571630bc87e791bc1d81f4859fb24c3cd562afc32",
+          "candidateStartSeconds": 0.29,
+          "candidateEndSeconds": 0.43,
+          "outputOffsetSeconds": 0,
+          "gainDb": -13,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/battle2.html",
+              "title": "薬莢1",
+              "originalFile": "Originals/SoundEffectLab/cartridge1.mp3",
+              "originalSha256": "3df173ebbddb789e5b7ee7f28d26d3b44ed1335526cebfe9a6ce1e15dd0a68d0",
+              "convertedWav": "Wav/SoundEffectLab/cartridge1.wav",
+              "convertedSha256": "b5e33ad24008314f99a6e7cd3b0c1604243df140cfc844875d5ef015a08433e9",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 1.1,
+              "gainDb": 0.0,
+              "offsetSeconds": 0.0
+            }
+          ]
+        },
+        {
+          "candidateId": "ShellDrop",
+          "candidateFile": "ShellDrop.wav",
+          "candidateSha256": "95fe49d4ea9e5786f4c76f6571630bc87e791bc1d81f4859fb24c3cd562afc32",
+          "candidateStartSeconds": 0.5,
+          "candidateEndSeconds": 0.67,
+          "outputOffsetSeconds": 0.27,
+          "gainDb": -16,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/battle2.html",
+              "title": "薬莢1",
+              "originalFile": "Originals/SoundEffectLab/cartridge1.mp3",
+              "originalSha256": "3df173ebbddb789e5b7ee7f28d26d3b44ed1335526cebfe9a6ce1e15dd0a68d0",
+              "convertedWav": "Wav/SoundEffectLab/cartridge1.wav",
+              "convertedSha256": "b5e33ad24008314f99a6e7cd3b0c1604243df140cfc844875d5ef015a08433e9",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 1.1,
+              "gainDb": 0.0,
+              "offsetSeconds": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "countdown.wav",
+      "purposeJa": "秒読み通知に転用した小さな機械音",
+      "durationSeconds": 0.075011,
+      "peakDbfs": -20.53,
+      "sha256": "ae2a75f7a7cb8bdf6ac19c06e07226acf732e2ac8e9b355b8f2bc68dc9cfa551",
+      "segments": [
+        {
+          "candidateId": "MechanicalClick",
+          "candidateFile": "MechanicalClick.wav",
+          "candidateSha256": "7e6fd759b080be8eb45b1d225607acfcedf98e2218110e13b0228ce68da22939",
+          "candidateStartSeconds": 0,
+          "candidateEndSeconds": 0.075,
+          "outputOffsetSeconds": 0,
+          "gainDb": -5,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/battle2.html",
+              "title": "拳銃の弾切れ",
+              "originalFile": "Originals/SoundEffectLab/handgun-out-bullets1.mp3",
+              "originalSha256": "a81d1552b0c8455424d0f2eab28560a10a0fc2556efac6dbb81cf7e39b3488b9",
+              "convertedWav": "Wav/SoundEffectLab/handgun-out-bullets1.wav",
+              "convertedSha256": "aa55ee46c0c8ba3489d23be3af532003ead26aac850d90eec7cd47c4d6993fe5",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 0.075,
+              "gainDb": -5,
+              "offsetSeconds": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "ui_hover.wav",
+      "purposeJa": "メニュー選択に転用した小さな機械音",
+      "durationSeconds": 0.075011,
+      "peakDbfs": -19.53,
+      "sha256": "e770c9a34970450046780ee529b31370807b850a32be5b902ee3c82fbb9a32fd",
+      "segments": [
+        {
+          "candidateId": "MechanicalClick",
+          "candidateFile": "MechanicalClick.wav",
+          "candidateSha256": "7e6fd759b080be8eb45b1d225607acfcedf98e2218110e13b0228ce68da22939",
+          "candidateStartSeconds": 0,
+          "candidateEndSeconds": 0.075,
+          "outputOffsetSeconds": 0,
+          "gainDb": -4,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/battle2.html",
+              "title": "拳銃の弾切れ",
+              "originalFile": "Originals/SoundEffectLab/handgun-out-bullets1.mp3",
+              "originalSha256": "a81d1552b0c8455424d0f2eab28560a10a0fc2556efac6dbb81cf7e39b3488b9",
+              "convertedWav": "Wav/SoundEffectLab/handgun-out-bullets1.wav",
+              "convertedSha256": "aa55ee46c0c8ba3489d23be3af532003ead26aac850d90eec7cd47c4d6993fe5",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 0.075,
+              "gainDb": -5,
+              "offsetSeconds": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "ui_click.wav",
+      "purposeJa": "メニュー決定に転用した空撃ちの機械音",
+      "durationSeconds": 0.13,
+      "peakDbfs": -19.53,
+      "sha256": "33a3c7920d5a6748285592659d6a9461b6eb3bc8ae803481aa90b381add19007",
+      "segments": [
+        {
+          "candidateId": "DryFire",
+          "candidateFile": "DryFire.wav",
+          "candidateSha256": "510cf2f9c9e101ffe5d0e728f70784eb1b7e179773eb96754a7729c81d27e465",
+          "candidateStartSeconds": 0,
+          "candidateEndSeconds": 0.13,
+          "outputOffsetSeconds": 0,
+          "gainDb": -9,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/battle2.html",
+              "title": "拳銃の弾切れ",
+              "originalFile": "Originals/SoundEffectLab/handgun-out-bullets1.mp3",
+              "originalSha256": "a81d1552b0c8455424d0f2eab28560a10a0fc2556efac6dbb81cf7e39b3488b9",
+              "convertedWav": "Wav/SoundEffectLab/handgun-out-bullets1.wav",
+              "convertedSha256": "aa55ee46c0c8ba3489d23be3af532003ead26aac850d90eec7cd47c4d6993fe5",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 0.19,
+              "gainDb": 0.0,
+              "offsetSeconds": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "ui_back.wav",
+      "purposeJa": "メニュー戻る操作に転用した小さな金属音",
+      "durationSeconds": 0.14,
+      "peakDbfs": -21.7,
+      "sha256": "5726d88349dcfc06f329f14f6224f069dc3594866b876a3bfad9bc9f33f0ca4e",
+      "segments": [
+        {
+          "candidateId": "ShellDrop",
+          "candidateFile": "ShellDrop.wav",
+          "candidateSha256": "95fe49d4ea9e5786f4c76f6571630bc87e791bc1d81f4859fb24c3cd562afc32",
+          "candidateStartSeconds": 0.29,
+          "candidateEndSeconds": 0.43,
+          "outputOffsetSeconds": 0,
+          "gainDb": -13,
+          "sourceRecordings": [
+            {
+              "sourcePage": "https://soundeffect-lab.info/sound/battle/battle2.html",
+              "title": "薬莢1",
+              "originalFile": "Originals/SoundEffectLab/cartridge1.mp3",
+              "originalSha256": "3df173ebbddb789e5b7ee7f28d26d3b44ed1335526cebfe9a6ce1e15dd0a68d0",
+              "convertedWav": "Wav/SoundEffectLab/cartridge1.wav",
+              "convertedSha256": "b5e33ad24008314f99a6e7cd3b0c1604243df140cfc844875d5ef015a08433e9",
+              "trimStartSeconds": 0,
+              "trimEndSeconds": 1.1,
+              "gainDb": 0.0,
+              "offsetSeconds": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

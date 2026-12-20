@@ -1,0 +1,18 @@
+{
+  "data/models/characters/swat/ch15_nonpbr.fbx|mixamorig:leftarm": {
+    "positionOffset": [0, 0, 0],
+    "rotationEulerDegrees": [4.1, -12.35, 15.61]
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|mixamorig:leftforearm": {
+    "positionOffset": [0, 0, 0],
+    "rotationEulerDegrees": [-6.93, -13.68, 3.83]
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|mixamorig:rightarm": {
+    "positionOffset": [0, 0, 0],
+    "rotationEulerDegrees": [8.82, 0.06, 0.84]
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|mixamorig:rightforearm": {
+    "positionOffset": [0, 0, 0],
+    "rotationEulerDegrees": [-12.29, -8.45, 3.29]
+  }
+}

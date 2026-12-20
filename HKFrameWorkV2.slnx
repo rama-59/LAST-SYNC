@@ -1,0 +1,16 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/GoBattle/">
+    <Project Path="GoBattle/controller-wpf/GoBattleControl.csproj">
+      <Platform Project="Any CPU" />
+    </Project>
+  </Folder>
+  <Project Path="HKClient/HKClient.vcxproj" Id="0e67c94d-69fe-44d2-85dd-92c0cfcaac5b" />
+  <Project Path="HKengine/HKengine.vcxproj" Id="6a5459b5-9d94-4f87-a37a-3acc1ab17184" />
+  <Project Path="HKGameShared/HKGameShared.vcxproj" Id="36e9b67e-740e-47a9-ba6c-929f6043d981" />
+  <Project Path="HKClientRuntime/HKClientRuntime.vcxproj" Id="7c65a3c2-4457-49a4-b45c-1b471cd71e89" />
+  <Project Path="HKGame/HKGame.vcxproj" Id="d024d0f0-33ed-4455-b8a1-c036110776c4" />
+</Solution>

@@ -1,0 +1,9 @@
+{
+  "models": [
+    "Data/Models/Characters/akai/Akai.fbx",
+    "Data\\Models\\Characters\\Swat\\Swat.fbx",
+    "Data\\Models\\Characters\\Swat\\Ch35_nonPBR.fbx",
+    "Data\\Models\\Characters\\Swat\\Ch15_nonPBR.fbx"
+  ],
+  "gameModel": "Data\\Models\\Characters\\Swat\\Ch15_nonPBR.fbx"
+}

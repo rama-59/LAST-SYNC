@@ -1,0 +1,9 @@
+{
+  "players": 3,
+  "ready_players": 3,
+  "clients": 3,
+  "lobby_port": 28081,
+  "battle_port": 28015,
+  "admin_port": 28090,
+  "map": "Data/Maps/CopperYardWide.hkmap"
+}

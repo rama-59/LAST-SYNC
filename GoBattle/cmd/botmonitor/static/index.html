@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HK · BOT モニター</title>
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="brand"><b>HK</b> <span>BOT モニター</span></div><div class="link"><i></i><span id="link">接続中</span><time id="clock"></time></div></header>
+<main>
+<aside>
+<form id="config">
+<h2>接続設定</h2>
+<fieldset id="fields">
+<label>接続するロビー<select id="preset">
+<option value="private">専用ロビーを自動起動</option>
+<option value="local">ローカル管理用ロビー</option>
+<option value="dev">開発ロビー（中継起動済み）</option>
+<option value="lan">LAN・Ubuntu</option>
+<option value="remote">公開ロビー・TLS</option>
+<option value="custom">URLを指定</option>
+</select></label>
+<label>ロビーURL<input id="lobby" required maxlength="240" spellcheck="false"></label>
+<label id="lanField" hidden>LAN内の接続先IP<input id="lan" value="127.0.0.1" spellcheck="false"></label>
+<label>対戦形式<select id="mode"><option value="1">TDM　1 vs 1</option><option value="2">TDM　2 vs 2</option><option value="3">TDM　3 vs 3</option><option value="4">TDM　4 vs 4</option><option value="5" selected>バトルロイヤル　100人</option></select></label>
+<label>起動するBOT数<input type="number" id="count" min="1" max="100" value="100" required></label>
+<div class="quick"><button type="button" data-count="2">2</button><button type="button" data-count="10">10</button><button type="button" data-count="50">50</button><button type="button" data-count="98">98</button><button type="button" data-count="100">100</button></div>
+<p id="hint"></p>
+<label>マッチング開始<select id="manual"><option value="0">入室後すぐに待機列へ</option><option value="1">ロビーに留まり、手動で開始</option></select></label>
+<details><summary>時間・接続間隔</summary>
+<div class="pair"><label>入場期限 (秒)<input type="number" id="wait" value="180" min="1" max="3600" required></label><label>対戦上限 (秒)<input type="number" id="seconds" value="300" min="1" max="3600" required></label></div>
+<label>接続間隔 (ms)<input type="number" id="ramp" min="0" max="1000" value="10" required></label>
+</details>
+</fieldset>
+<button id="start" class="primary">▶　BOT を起動</button>
+<button id="ready" class="primary" type="button" hidden>マッチング開始</button>
+<button id="stop" type="button" hidden>全 BOT を停止</button>
+<p id="explain"></p>
+</form>
+</aside>
+<section>
+<div class="heading"><div><h1>クライアント一覧</h1><p id="target">起動後に各BOTの接続状態を表示します</p></div><div id="elapsed">00:00</div></div>
+<div id="message" role="alert" hidden></div>
+<div id="stats">
+<div>起動対象<b id="total">0</b></div>
+<div>ロビー内<b id="idle">0</b></div>
+<div>待機列<b id="queued">0</b></div>
+<div>入場済み<b id="active">0</b></div>
+<div>終了<b id="ended">0</b></div>
+<div>異常<b id="errors">0</b></div>
+</div>
+<div class="toolbar"><input type="search" id="search" placeholder="BOT名・試合IDで検索" aria-label="検索"><select id="filter" aria-label="状態"><option value="">すべての状態</option><option value="idle">ロビー内</option><option value="queued">待機列</option><option value="active">入場済み</option><option value="ended">終了</option><option value="errors">異常のみ</option></select><button type="button" id="save" disabled>JSON 保存 ↓</button></div>
+<div class="table"><table><thead><tr><th>BOT名</th><th>状態</th><th>試合ID</th><th>ID</th><th>HP</th><th>キル</th><th>受信後 ms</th><th>Snapshot</th><th>入力数</th><th>ACK</th><th>受信 KB</th><th>不正 / 復元失敗</th></tr></thead><tbody id="clients"></tbody></table>
+<div id="empty">BOT を起動すると、ここに接続状況が表示されます。</div></div>
+<footer>受信後 ms は計測時点での最新Snapshotの経過時間です。1秒以上の未受信は「受信停滞」と表示します。<br>入場期限にはロビー待機時間を含みます。画面を閉じても実行は継続します。終了するには起動元で Ctrl+C を押してください。</footer>
+</section>
+</main>
+</body></html>

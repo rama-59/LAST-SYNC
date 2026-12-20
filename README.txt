@@ -13,7 +13,9 @@ Windows 11 x64、Visual Studio 2026（C++によるデスクトップ開発、MSV
 Windows SDK、C++ CMake ツール）、Go 1.22以降が必要です。
 初回はGoの依存パッケージを取得できる環境で実行してください。
 
-1. git clone https://github.com/rama-59/LAST-SYNC.git
+1. Git LFS を有効にしてから、次のコマンドで取得します。
+   git lfs install
+   git clone https://github.com/rama-59/LAST-SYNC.git
 2. LAST-SYNC フォルダーで Build.bat を実行します。
 3. 完了したら StartLocal.bat を実行します。外部サーバーへの登録は不要です。
 4. ゲームで「1対1」を選び、「マッチングに参加」を押します。
@@ -38,6 +40,8 @@ Protocol          通信のデータ定義
 Tests             通信の互換性や同期処理のテスト
 
 ■ 使用素材・ライブラリ
+キャラクター・モーション   Mixamo
+効果音ラボ   https://soundeffect-lab.info/
 Kenney（CC0）     Data/Models/Portfolio/SOURCES.json
 Noto Sans JP       Data/Fonts/OFL.txt
 Assimp             HKengine/99-ThirdParty/Assimp/NOTICE.txt

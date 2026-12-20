@@ -1,0 +1,342 @@
+{
+  "data/models/characters/akai/akai.fbx|aimidle": {
+    "clipName": "AimIdle",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimIdle.fbx"
+  },
+  "data/models/characters/akai/akai.fbx|aimrun": {
+    "clipName": "AimRun",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimRun.fbx"
+  },
+  "data/models/characters/akai/akai.fbx|aimwalk": {
+    "clipName": "AimWalk",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimWalk.fbx"
+  },
+  "data/models/characters/akai/akai.fbx|aimwalkback": {
+    "clipName": "AimWalkBack",
+    "sourcePath": "Data/Models/Characters/Anim/Backwards_Rifle_Walk.fbx"
+  },
+  "data/models/characters/akai/akai.fbx|aimwalkleft": {
+    "clipName": "AimWalkLeft",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimWalkLeft.fbx"
+  },
+  "data/models/characters/akai/akai.fbx|aimwalkright": {
+    "clipName": "AimWalkRight",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimWalkRight.fbx"
+  },
+  "data/models/characters/akai/akai.fbx|akai_run": {
+    "clipName": "Akai_Run",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_Run.fbx"
+  },
+  "data/models/characters/akai/akai.fbx|akai_walk": {
+    "clipName": "Akai_Walk",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_Walk.fbx"
+  },
+  "data/models/characters/akai/akai.fbx|fall": {
+    "clipName": "Fall",
+    "sourcePath": "Data/Models/Characters/Anim/Jump_Loop.fbx"
+  },
+  "data/models/characters/akai/akai.fbx|idle": {
+    "clipName": "Idle",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_Idle.fbx"
+  },
+  "data/models/characters/akai/akai.fbx|jump": {
+    "clipName": "Jump",
+    "sourcePath": "Data/Models/Characters/Anim/Jump_Up.fbx"
+  },
+  "data/models/characters/akai/akai.fbx|land": {
+    "clipName": "Land",
+    "sourcePath": "Data/Models/Characters/Anim/Jump_Down.fbx"
+  },
+  "data/models/characters/akai/akai.fbx|run": {
+    "clipName": "Run",
+    "sourcePath": "Data/Models/Characters/Anim/Jog_Forward.fbx"
+  },
+  "data/models/characters/akai/akai.fbx|walk": {
+    "clipName": "Walk",
+    "sourcePath": "Data/Models/Characters/Anim/Walking.fbx"
+  },
+  "data/models/characters/akai/akai.fbx|walkback": {
+    "clipName": "WalkBack",
+    "sourcePath": "Data/Models/Characters/Anim/Walking_Backwards.fbx"
+  },
+  "data/models/characters/akai/akai.fbx|walkleft": {
+    "clipName": "WalkLeft",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_WalkLeft.fbx"
+  },
+  "data/models/characters/akai/akai.fbx|walkright": {
+    "clipName": "WalkRight",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_WalkRight.fbx"
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|aimidle": {
+    "clipName": "AimIdle",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimIdle.fbx"
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|aimrun": {
+    "clipName": "AimRun",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimRun.fbx"
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|aimwalk": {
+    "clipName": "AimWalk",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimWalk.fbx"
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|aimwalkback": {
+    "clipName": "AimWalkBack",
+    "sourcePath": "Data/Models/Characters/Anim/Backwards_Rifle_Walk.fbx"
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|aimwalkleft": {
+    "clipName": "AimWalkLeft",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimWalkLeft.fbx"
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|aimwalkright": {
+    "clipName": "AimWalkRight",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimWalkRight.fbx"
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|akai_run": {
+    "clipName": "Akai_Run",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_Run.fbx"
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|akai_walk": {
+    "clipName": "Akai_Walk",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_Walk.fbx"
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|fall": {
+    "clipName": "Fall",
+    "sourcePath": "Data/Models/Characters/Anim/Jump_Loop.fbx"
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|idle": {
+    "clipName": "Idle",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_Idle.fbx"
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|jump": {
+    "clipName": "Jump",
+    "sourcePath": "Data/Models/Characters/Anim/Jump_Up.fbx"
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|land": {
+    "clipName": "Land",
+    "sourcePath": "Data/Models/Characters/Anim/Jump_Down.fbx"
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|run": {
+    "clipName": "Run",
+    "sourcePath": "Data/Models/Characters/Anim/Jog_Forward.fbx"
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|walk": {
+    "clipName": "Walk",
+    "sourcePath": "Data/Models/Characters/Anim/Walking.fbx"
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|walkback": {
+    "clipName": "WalkBack",
+    "sourcePath": "Data/Models/Characters/Anim/Walking_Backwards.fbx"
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|walkleft": {
+    "clipName": "WalkLeft",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_WalkLeft.fbx"
+  },
+  "data/models/characters/swat/ch15_nonpbr.fbx|walkright": {
+    "clipName": "WalkRight",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_WalkRight.fbx"
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|aimidle": {
+    "clipName": "AimIdle",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimIdle.fbx"
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|aimrun": {
+    "clipName": "AimRun",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimRun.fbx"
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|aimwalk": {
+    "clipName": "AimWalk",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimWalk.fbx"
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|aimwalkback": {
+    "clipName": "AimWalkBack",
+    "sourcePath": "Data/Models/Characters/Anim/Backwards_Rifle_Walk.fbx"
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|aimwalkleft": {
+    "clipName": "AimWalkLeft",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimWalkLeft.fbx"
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|aimwalkright": {
+    "clipName": "AimWalkRight",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimWalkRight.fbx"
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|akai_run": {
+    "clipName": "Akai_Run",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_Run.fbx"
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|akai_walk": {
+    "clipName": "Akai_Walk",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_Walk.fbx"
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|fall": {
+    "clipName": "Fall",
+    "sourcePath": "Data/Models/Characters/Anim/Jump_Loop.fbx"
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|idle": {
+    "clipName": "Idle",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_Idle.fbx"
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|jump": {
+    "clipName": "Jump",
+    "sourcePath": "Data/Models/Characters/Anim/Jump_Up.fbx"
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|land": {
+    "clipName": "Land",
+    "sourcePath": "Data/Models/Characters/Anim/Jump_Down.fbx"
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|run": {
+    "clipName": "Run",
+    "sourcePath": "Data/Models/Characters/Anim/Jog_Forward.fbx"
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|walk": {
+    "clipName": "Walk",
+    "sourcePath": "Data/Models/Characters/Anim/Walking.fbx"
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|walkback": {
+    "clipName": "WalkBack",
+    "sourcePath": "Data/Models/Characters/Anim/Walking_Backwards.fbx"
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|walkleft": {
+    "clipName": "WalkLeft",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_WalkLeft.fbx"
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx|walkright": {
+    "clipName": "WalkRight",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_WalkRight.fbx"
+  },
+  "data/models/characters/swat/swat.fbx|aimidle": {
+    "clipName": "AimIdle",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimIdle.fbx"
+  },
+  "data/models/characters/swat/swat.fbx|aimrun": {
+    "clipName": "AimRun",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimRun.fbx"
+  },
+  "data/models/characters/swat/swat.fbx|aimwalk": {
+    "clipName": "AimWalk",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimWalk.fbx"
+  },
+  "data/models/characters/swat/swat.fbx|aimwalkback": {
+    "clipName": "AimWalkBack",
+    "sourcePath": "Data/Models/Characters/Anim/Backwards_Rifle_Walk.fbx"
+  },
+  "data/models/characters/swat/swat.fbx|aimwalkleft": {
+    "clipName": "AimWalkLeft",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimWalkLeft.fbx"
+  },
+  "data/models/characters/swat/swat.fbx|aimwalkright": {
+    "clipName": "AimWalkRight",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimWalkRight.fbx"
+  },
+  "data/models/characters/swat/swat.fbx|akai_run": {
+    "clipName": "Akai_Run",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_Run.fbx"
+  },
+  "data/models/characters/swat/swat.fbx|akai_walk": {
+    "clipName": "Akai_Walk",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_Walk.fbx"
+  },
+  "data/models/characters/swat/swat.fbx|fall": {
+    "clipName": "Fall",
+    "sourcePath": "Data/Models/Characters/Anim/Jump_Loop.fbx"
+  },
+  "data/models/characters/swat/swat.fbx|idle": {
+    "clipName": "Idle",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_Idle.fbx"
+  },
+  "data/models/characters/swat/swat.fbx|jump": {
+    "clipName": "Jump",
+    "sourcePath": "Data/Models/Characters/Anim/Jump_Up.fbx"
+  },
+  "data/models/characters/swat/swat.fbx|land": {
+    "clipName": "Land",
+    "sourcePath": "Data/Models/Characters/Anim/Jump_Down.fbx"
+  },
+  "data/models/characters/swat/swat.fbx|run": {
+    "clipName": "Run",
+    "sourcePath": "Data/Models/Characters/Anim/Jog_Forward.fbx"
+  },
+  "data/models/characters/swat/swat.fbx|walk": {
+    "clipName": "Walk",
+    "sourcePath": "Data/Models/Characters/Anim/Walking.fbx"
+  },
+  "data/models/characters/swat/swat.fbx|walkback": {
+    "clipName": "WalkBack",
+    "sourcePath": "Data/Models/Characters/Anim/Walking_Backwards.fbx"
+  },
+  "data/models/characters/swat/swat.fbx|walkleft": {
+    "clipName": "WalkLeft",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_WalkLeft.fbx"
+  },
+  "data/models/characters/swat/swat.fbx|walkright": {
+    "clipName": "WalkRight",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_WalkRight.fbx"
+  },
+  "data/models/characters/woman/woman.fbx|aimidle": {
+    "clipName": "AimIdle",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimIdle.fbx"
+  },
+  "data/models/characters/woman/woman.fbx|aimrun": {
+    "clipName": "AimRun",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimRun.fbx"
+  },
+  "data/models/characters/woman/woman.fbx|aimwalk": {
+    "clipName": "AimWalk",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimWalk.fbx"
+  },
+  "data/models/characters/woman/woman.fbx|aimwalkback": {
+    "clipName": "AimWalkBack",
+    "sourcePath": "Data/Models/Characters/Anim/Backwards_Rifle_Walk.fbx"
+  },
+  "data/models/characters/woman/woman.fbx|aimwalkleft": {
+    "clipName": "AimWalkLeft",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimWalkLeft.fbx"
+  },
+  "data/models/characters/woman/woman.fbx|aimwalkright": {
+    "clipName": "AimWalkRight",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_AimWalkRight.fbx"
+  },
+  "data/models/characters/woman/woman.fbx|akai_run": {
+    "clipName": "Akai_Run",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_Run.fbx"
+  },
+  "data/models/characters/woman/woman.fbx|akai_walk": {
+    "clipName": "Akai_Walk",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_Walk.fbx"
+  },
+  "data/models/characters/woman/woman.fbx|fall": {
+    "clipName": "Fall",
+    "sourcePath": "Data/Models/Characters/Anim/Jump_Loop.fbx"
+  },
+  "data/models/characters/woman/woman.fbx|idle": {
+    "clipName": "Idle",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_Idle.fbx"
+  },
+  "data/models/characters/woman/woman.fbx|jump": {
+    "clipName": "Jump",
+    "sourcePath": "Data/Models/Characters/Anim/Jump_Up.fbx"
+  },
+  "data/models/characters/woman/woman.fbx|land": {
+    "clipName": "Land",
+    "sourcePath": "Data/Models/Characters/Anim/Jump_Down.fbx"
+  },
+  "data/models/characters/woman/woman.fbx|run": {
+    "clipName": "Run",
+    "sourcePath": "Data/Models/Characters/Anim/Jog_Forward.fbx"
+  },
+  "data/models/characters/woman/woman.fbx|walk": {
+    "clipName": "Walk",
+    "sourcePath": "Data/Models/Characters/Anim/Walking.fbx"
+  },
+  "data/models/characters/woman/woman.fbx|walkback": {
+    "clipName": "WalkBack",
+    "sourcePath": "Data/Models/Characters/Anim/Walking_Backwards.fbx"
+  },
+  "data/models/characters/woman/woman.fbx|walkleft": {
+    "clipName": "WalkLeft",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_WalkLeft.fbx"
+  },
+  "data/models/characters/woman/woman.fbx|walkright": {
+    "clipName": "WalkRight",
+    "sourcePath": "Data/Models/Characters/Anim/Akai_WalkRight.fbx"
+  }
+}

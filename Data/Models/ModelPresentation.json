@@ -1,0 +1,17 @@
+{
+  "data/models/characters/akai/akai.fbx": {
+    "positionOffset": [0, -1.0000267, 0],
+    "yawOffsetDegrees": 180,
+    "uniformScale": 1.11059999
+  },
+  "data/models/characters/swat/ch35_nonpbr.fbx": {
+    "positionOffset": [0, -0.998819172, 0],
+    "yawOffsetDegrees": 180,
+    "uniformScale": 0.0111496076
+  },
+  "data/models/characters/swat/swat.fbx": {
+    "positionOffset": [0, -1, 0],
+    "yawOffsetDegrees": 180,
+    "uniformScale": 0.0110999998
+  }
+}

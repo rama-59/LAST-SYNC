@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HK Server Control</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/vendor/xterm.css"><script src="/vendor/xterm.js" defer></script><script src="/app.js" defer></script><script src="/activity.js" defer></script><script src="/fleet.js" defer></script><script src="/terminal.js" defer></script><script src="/traffic.js" defer></script><script src="/aoi.js" defer></script></head>
+<body><header><div><span class="eyebrow">HKFRAMEWORK V2</span><h1>Server Control</h1></div><span id="connection" role="status">未接続</span><button id="logout" hidden>ログアウト</button></header>
+<main>
+<section id="login" class="card narrow"><span class="eyebrow">管理者接続</span><h2>サーバーにログイン</h2><p>管理用の Web アクセスキーを入力してください。接続には自分専用の PC またはスマホを使用します。</p><form id="login-form"><label>Web アクセスキー<input id="token" type="password" autocomplete="off" required maxlength="64" spellcheck="false"></label><button type="submit" class="primary">ログイン</button></form><p class="muted">Ubuntu の管理 API トークンはこの画面に入力しません。</p></section>
+<div id="app" hidden>
+<section class="target card"><div><span class="eyebrow">管理対象</span><h2 id="label">—</h2><p id="role" class="muted"></p></div><label>操作する試合<select id="target"><option value="">稼働試合を選択</option></select></label><button id="refresh">状態を更新</button></section>
+<div id="notice" class="notice" role="status" aria-live="polite">接続を確認しています。</div>
+<section id="pending" class="card warning" hidden><h2>操作結果の確認が必要です</h2><p id="pending-text"></p><div class="actions"><button id="lookup" class="primary">同じ要求 ID で結果確認</button><button id="release">手動で確認済みにする</button></div><p>結果が不明な操作を自動再送しません。手動解除は操作の取消ではありません。</p></section>
+<nav aria-label="管理メニュー"><button data-tab="overview" aria-selected="true">稼働状況</button><button data-tab="activity" hidden>ライブログ</button><button data-tab="fleet">VM 稼働履歴</button><button data-tab="nextnetwork">次試合の通信設定</button><button data-tab="network">稼働中の通信設定</button><button data-tab="maps">次試合のマップ</button><button data-tab="policy">次試合の条件</button><button data-tab="captures">通信計測</button><button data-tab="bots">Bot</button><button data-tab="terminal">ターミナル</button></nav>
+<section id="activity" class="pane card" hidden>
+  <div class="actions"><h2>ライブログ</h2><button id="activity-pause">一時停止</button><button id="activity-reset">絞り込み解除</button></div>
+  <div class="activity-controls">
+    <label>クライアント<select id="activity-player"><option value="">すべての接続</option></select></label>
+    <label>アクション<select id="activity-kind"><option value="">すべての操作</option></select></label>
+    <label>検索<input type="search" id="activity-search" placeholder="名前・ID・試合・本文" maxlength="128"></label>
+  </div>
+  <p class="muted">全VMの直近2,048件を新しい順に表示します。IDは接続ごとに変わります。時刻は閲覧端末の現地時間です。</p>
+  <div class="actions"><span id="activity-status" role="status"></span><span id="activity-count"></span></div>
+  <div id="activity-list" tabindex="0" aria-label="ログ一覧"></div>
+</section>
+<section id="overview" class="pane">
+<div class="metrics"><article class="card"><span>ロビー接続</span><strong id="lobby-count">—</strong></article><article class="card"><span>稼働試合</span><strong id="match-count">—</strong></article><article class="card"><span>選択試合の参加枠</span><strong id="player-count">—</strong></article></div>
+<section class="card"><h2>対戦サーバーの構成</h2><p id="server-summary"></p>
+<div id="servers"></div><p id="updated" class="muted"></p></section>
+<template id="server-group"><details class="server-group"><summary><strong></strong> <span></span></summary><div class="table-wrap"><table><thead><tr><th>サーバー枠</th><th>試合</th><th>参加人数 / 定員</th><th>受付・エラー</th></tr></thead><tbody></tbody></table></div></details></template>
+<section class="card"><h2>選択試合の参加者</h2><p id="monitor-info" class="muted">試合を選択してください。</p><div class="table-wrap"><table><thead><tr><th>名前 / ID</th><th>RTT / 揺らぎ</th><th>受信経過</th><th>確認</th><th>操作</th></tr></thead><tbody id="clients"></tbody></table></div><button id="cancel-match" class="danger" data-write disabled>選択試合を中止…</button></section></section>
+<section id="fleet" class="pane" hidden>
+<section class="card"><h2>VM ごとの同時稼働</h2><p id="fleet-status" role="status" class="muted"></p><div id="fleet-vms"></div></section>
+<section class="card"><h2>試合の稼働時間と合計負荷</h2><p>バーはワーカーの割当から返却までの時間です。時刻を選ぶと、その時点の全試合の負荷を表示します。</p>
+<label>表示範囲<select id="fleet-scope"><option value="">すべてのVM</option></select></label><label for="fleet-time">計測時刻 <output id="fleet-selected"></output></label><input type="range" id="fleet-time" min="0" max="0" step="1" value="0"><button id="fleet-live" type="button">最新に戻る</button>
+<p id="fleet-total"></p><p id="fleet-span-window" class="muted"></p><div id="fleet-timeline"></div></section>
+</section>
+<section id="nextnetwork" class="pane card" hidden><h2>次試合の通信設定（ホスト共通）</h2><p>GoBattle が停止していても保存できます。新しく予約される試合の参加受付前に反映し、稼働中の試合は変更しません。ロビーの専用ジャーナルへ保存します。位相分散・イベント同梱を有効にした worker はスナップショット間隔 3 が必須です。反映を拒否された場合は保存値を修正してください。</p><button id="load-nextnetwork">編集を破棄して保存値を取得</button><p id="nextnetwork-meta" class="muted">未取得</p><form id="nextnetwork-form" class="form-grid">
+<label>スナップショット間隔（tick）<input name="snapshot_interval_ticks" type="number" min="1" max="60" step="1" required></label><label>補間遅延（ms）<input name="remote_interpolation_delay_ms" type="number" min="0" max="1000" step="1" required></label><label>補正速度<input name="remote_correction_speed" type="number" min="0" max="10" step="0.01" required></label><label>巻戻し上限（ms）<input name="max_rewind_ms" type="number" min="0" max="500" step="1" required></label><label>巻戻し警告許容（ms）<input name="rewind_warning_tolerance_ms" type="number" min="0" max="1000" step="1" required></label><button type="submit" class="primary" data-write disabled>確認して次試合用に保存…</button></form>
+<section class="aoi-section" aria-labelledby="aoi-heading">
+<h3 id="aoi-heading">プレイヤーの配信範囲（AOI）</h3>
+<p>近くのプレイヤーは全方向、遠くのプレイヤーは視線の前方で配信します。予約された試合は、終了まで同じ設定を使います。</p>
+<button type="button" id="load-aoi">保存値を読み込む</button>
+<p id="aoi-meta" class="muted" role="status">未取得</p><p id="aoi-live" class="muted"></p>
+<div class="aoi-layout">
+<form id="aoi-form">
+<fieldset><legend>近距離の円形</legend><label>追加半径（m）<input aria-label="近距離の追加半径" name="nearEnter" type="number" min="0" step="any" required disabled></label><label>退出半径（m）<input aria-label="近距離の退出半径" name="nearExit" type="number" min="0" step="any" required disabled></label></fieldset>
+<fieldset><legend>前方の扇形（両方 -1 で距離無制限）</legend><label>追加距離（m）<input aria-label="扇形の追加距離" name="farEnter" type="number" min="-1" step="any" required disabled></label><label>退出距離（m）<input aria-label="扇形の退出距離" name="farExit" type="number" min="-1" step="any" required disabled></label><label>追加の開き角（°）<input name="coneEnterDeg" type="number" min="0" max="360" step="any" required disabled></label><label>退出の開き角（°）<input name="coneExitDeg" type="number" min="0" max="360" step="any" required disabled></label></fieldset>
+<fieldset><legend>範囲外の保持と人数</legend><label>保持時間（tick）<input name="lingerTicks" type="number" min="0" max="4294967295" step="1" required disabled></label><label>自分を除く配信上限（人）<input name="maxOthers" type="number" min="1" max="32" step="1" required disabled></label></fieldset>
+<p class="muted">60 tick で 1 秒です。両方の角度を 0° にすると円形のみになり、範囲外で即退出します。</p>
+<p id="aoi-validation" class="error" aria-live="polite"></p>
+<button type="submit" class="primary" data-write disabled>AOI を次の試合に適用…</button>
+</form>
+<figure class="aoi-figure"><canvas id="aoi-diagram" width="400" height="400" role="img" aria-label="AOI の水平面プレビュー"></canvas>
+<figcaption><span class="aoi-enter">実線は追加範囲</span> ／ <span class="aoi-exit">破線は退出範囲</span></figcaption>
+<label>プレビューの視線 <output id="aoi-yaw-value">0°</output><input id="aoi-yaw" type="range" min="0" max="359" value="0"></label>
+<p id="aoi-preview-meta" class="muted"></p></figure>
+</div></section>
+</section>
+<section id="network" class="pane card" hidden><h2>稼働中の通信設定</h2><p>選択試合の実行中の値を変更します。起動設定ファイルには保存しません。</p><button id="load-network">編集を破棄して実値を取得</button><p id="network-meta" class="muted">未取得</p><p id="active-aoi" class="muted"></p><form id="network-form" class="form-grid">
+<label>スナップショット間隔（tick）<input name="snapshot_interval_ticks" type="number" min="1" max="60" step="1" required></label><label>補間遅延（ms）<input name="remote_interpolation_delay_ms" type="number" min="0" max="1000" step="1" required></label><label>補正速度<input name="remote_correction_speed" type="number" min="0" max="10" step="0.01" required></label><label>巻戻し上限（ms）<input name="max_rewind_ms" type="number" min="0" max="500" step="1" required></label><label>巻戻し警告許容（ms）<input name="rewind_warning_tolerance_ms" type="number" min="0" max="1000" step="1" required></label><button type="submit" class="primary" data-write disabled>確認して適用…</button></form></section>
+<section id="maps" class="pane card" hidden>
+  <h2>次試合のマップ</h2>
+  <p>対戦形式ごとに設定できます。保存後に予約する試合から適用されます。</p>
+  <div class="map-toolbar">
+    <label>対戦形式<select id="map-queue" disabled></select></label>
+    <button id="load-maps">保存済みの設定を再読込</button>
+  </div>
+  <p id="maps-meta" class="muted" aria-live="polite">未取得</p>
+  <form id="maps-form">
+    <label>選択方法<select id="map-mode"><option value="fixed">固定（1枚）</option><option value="random">ランダム（選択した候補から毎試合抽選）</option></select></label>
+    <fieldset id="map-options"><legend>この人数で使えるマップ</legend></fieldset>
+    <button type="submit" class="primary" data-write disabled>この形式に保存…</button>
+  </form>
+</section>
+<section id="policy" class="pane card" hidden><h2>次試合の条件</h2><p>新規の予約から有効になります。最大設定は100人です。100人での実機動作を保証するものではありません。</p><button id="load-policy">編集を破棄して実値を取得</button><p id="policy-meta" class="muted">未取得</p><form id="policy-form" class="form-grid"><label>参加上限（1–100）<input name="capacity" type="number" min="1" max="100" step="1" required></label><label>Ready の必要人数<input name="threshold" type="number" min="1" max="100" step="1" required></label><label>開始待機（秒）<input name="wait_seconds" type="number" min="1" max="3600" step="1" required></label><label>追加待機（秒）<input name="extension_seconds" type="number" min="0" max="3600" step="1" required></label><label>読込待機（秒）<input name="load_seconds" type="number" min="0" max="3600" step="1" required></label><button type="submit" class="primary" data-write disabled>確認して適用…</button></form></section>
+<section id="captures" class="pane card" hidden><h2>UDP 通信計測</h2><p>選択中の試合の GoBattle で計測し、GoLobby の専用領域へ保存します。同時に1件、最大300秒・先頭512件のパケット情報、保存32件が上限です。先頭情報の上限後も通信量の集計は続きます。</p><p class="callout">保存内容は時刻差・方向・種類・サイズ・形式検証・ACK 番号です。生の内容、IP、認証情報、チャット本文は保存しません。UDP バイトはゲームのヘッダーを含むソケットのデータ量です。送信成功はソケットの受付で、相手への到達保証ではありません。受信は不正なパケットも含み、形式検証は認証成功を意味しません。IP/UDP 推定は IPv4 28 / IPv6 48 バイトを加算し、断片化や回線全体の量は含みません。</p><form id="capture-form" class="form-grid"><label>計測時間の上限（秒）<input id="capture-seconds" type="number" min="1" max="300" value="30" step="1" required></label><label>パケット情報の最大件数<input id="capture-events" type="number" min="1" max="512" value="256" step="1" required></label><button id="capture-start" type="submit" class="primary" data-write disabled>選択試合の計測を開始…</button></form><button id="refresh-captures">一覧を更新</button><p id="capture-status" class="muted">未取得</p><div id="capture-list"></div><section id="capture-detail" hidden><h3>選択した計測</h3><p id="capture-detail-meta"></p><div class="table-wrap"><table><thead><tr><th>方向</th><th>種別（数値）</th><th>パケット</th><th>UDP バイト</th></tr></thead><tbody id="capture-types"></tbody></table></div><div class="table-wrap"><table><thead><tr><th>開始から ms</th><th>方向 / 種別</th><th>サイズ</th><th>形式 / ACK</th><th>結果</th></tr></thead><tbody id="capture-packets"></tbody></table></div></section></section>
+<section id="bots" class="pane" hidden>
+<section class="card">
+<h2>サーバーから Bot を参加させる</h2>
+<p id="bot-location"></p>
+<form id="bots-form" class="form-grid">
+<label>参加先<select id="bot-mode">
+<option value="1">チームデスマッチ 1対1</option>
+<option value="2">チームデスマッチ 2対2</option>
+<option value="3">チームデスマッチ 3対3</option>
+<option value="4" selected>チームデスマッチ 4対4</option>
+<option value="5">バトルロワイヤル 100人</option>
+<option value="0">上部で選択した開始待ちの試合</option>
+</select></label>
+<label>Bot 人数<input id="bot-count" type="number" min="1" max="8" step="1" value="7" required></label>
+<label>参加後の実行時間（秒）<input id="bot-seconds" type="number" min="1" max="1800" step="1" value="360" required></label>
+<button type="submit" class="primary" data-write disabled>Bot を参加させる</button>
+</form>
+<p id="bot-help"></p>
+<p class="muted">対戦形式を選ぶと、Bot は人間と同じ待機列に入り、敵との戦闘とバトロワの安置への移動を行います。同時に1回、最大30分です。停止ボタンで、この画面が参加させた Bot を終了できます。</p>
+</section>
+<section class="card"><h2>Bot の実行状態</h2><button id="refresh-bots">状態を確認</button><div id="bot-runs"></div><p class="muted">実接続数は稼働状況で確認できます。参加成功・失敗数は実行終了時に集計します。</p></section>
+</section>
+<section id="terminal" class="pane card" hidden><h2>Ubuntu 対話型ターミナル</h2><p id="terminal-location"></p><p class="callout">これは実際のホストシェルです。専用キーは信頼する管理者だけに渡してください。同じ OS ユーザーが読めるファイル・プロセス・管理用秘密情報にもアクセスできる権限です。root / sudo を自動付与しません。入力と出力は記録しませんが、実行するコマンド自身が保存・変更する内容には注意してください。</p><div class="actions"><button id="terminal-open" class="primary" disabled>権限と接続先を確認して開く…</button><button id="terminal-close" disabled>セッションを終了</button><button id="terminal-ctrl-c" disabled>Ctrl+C</button><button id="terminal-ctrl-d" disabled>Ctrl+D</button><button id="terminal-tab" disabled>Tab</button></div><p id="terminal-status" class="muted">未接続。Linux 上で明示的に有効にした場合だけ利用できます。</p><div id="terminal-screen" aria-label="対話型ターミナル"></div><form id="terminal-line"><label>スマホ用の1行入力<input id="terminal-input" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" disabled></label><button type="submit" disabled>入力＋Enter を送信</button></form><p class="muted">最大10分・入力のない状態は最大2分・同時1セッション。タブを閉じる／ログアウト／サービスの正常終了で所有シェルと同じ端末セッションのジョブを終了します。意図的に端末から切り離したプロセスや強制終了時の回収には OS 側の管理が必要です。</p></section>
+</div><p id="error" class="error" role="alert"></p><footer>Go authoritative · 管理 API は loopback 限定 · ネットワーク設定・VM電源の自動変更なし</footer>
+</main></body></html>
