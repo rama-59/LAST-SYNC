@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32"><Configuration>Debug</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32"><Configuration>Release</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64"><Configuration>Debug</Configuration><Platform>x64</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64"><Configuration>Release</Configuration><Platform>x64</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{36E9B67E-740E-47A9-BA6C-929F6043D981}</ProjectGuid>
+    <RootNamespace>HKGameShared</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\HKengine;$(ProjectDir)..\;$(ProjectDir)..\HKengine\99-ThirdParty\Include;$(ProjectDir)..\HKengine\99-ThirdParty\Include\imgui;$(ProjectDir)..\HKengine\99-ThirdParty\Include\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\HKengine;$(ProjectDir)..\;$(ProjectDir)..\HKengine\99-ThirdParty\Include;$(ProjectDir)..\HKengine\99-ThirdParty\Include\imgui;$(ProjectDir)..\HKengine\99-ThirdParty\Include\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\HKengine;$(ProjectDir)..\;$(ProjectDir)..\HKengine\99-ThirdParty\Include;$(ProjectDir)..\HKengine\99-ThirdParty\Include\imgui;$(ProjectDir)..\HKengine\99-ThirdParty\Include\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\HKengine;$(ProjectDir)..\;$(ProjectDir)..\HKengine\99-ThirdParty\Include;$(ProjectDir)..\HKengine\99-ThirdParty\Include\imgui;$(ProjectDir)..\HKengine\99-ThirdParty\Include\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="Input\PlayerCommand.h" />
+    <ClInclude Include="Network\ChatSerializer.h" />
+    <ClInclude Include="Network\CombatEventSerializer.h" />
+    <ClInclude Include="Network\PlayerCommandSerializer.h" />
+    <ClInclude Include="Network\ProjectileSerializer.h" />
+    <ClInclude Include="Network\SnapshotSerializer.h" />
+    <ClInclude Include="Network\DeltaSnapshotStream.h" />
+    <ClInclude Include="Network\SnapshotStream.h" />
+    <ClInclude Include="Network\ScoreboardStream.h" />
+    <ClInclude Include="Network\MatchStatus.h" />
+    <ClInclude Include="Physics\PlayerBody.h" />
+    <ClInclude Include="Physics\StaticFieldCollision.h" />
+    <ClInclude Include="Settings\PlayerBodySettingsSerializer.h" />
+    <ClInclude Include="World\AmmoTuning.h" />
+    <ClInclude Include="World\GameCollisionLayers.h" />
+    <ClInclude Include="World\LagCompensation.h" />
+    <ClInclude Include="World\MatchTuning.h" />
+    <ClInclude Include="World\PlayerHistory.h" />
+    <ClInclude Include="World\PlayerState.h" />
+    <ClInclude Include="World\PlayerStateComponent.h" />
+    <ClInclude Include="World\PlayerStateSnapshot.h" />
+    <ClInclude Include="World\ProjectileTuning.h" />
+    <ClInclude Include="World\ServerProjectile.h" />
+    <ClInclude Include="World\Simulation.h" />
+    <ClInclude Include="World\SpawnPoint.h" />
+    <ClInclude Include="World\WorldSnapshot.h" />
+    <ClInclude Include="World\WorldSnapshotBuilder.h" />
+    <ClInclude Include="World\Map\MapData.h" />
+    <ClInclude Include="World\Map\MapCatalog.h" />
+    <ClInclude Include="World\Map\MapDataSerializer.h" />
+  <ClInclude Include="World\PlayerPresentation.h" /></ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Network\ChatSerializer.cpp" />
+    <ClCompile Include="Network\CombatEventSerializer.cpp" />
+    <ClCompile Include="Network\PlayerCommandSerializer.cpp" />
+    <ClCompile Include="Network\ProjectileSerializer.cpp" />
+    <ClCompile Include="Network\SnapshotSerializer.cpp" />
+    <ClCompile Include="Network\DeltaSnapshotStream.cpp" />
+    <ClCompile Include="Network\SnapshotStream.cpp" />
+    <ClCompile Include="Network\ScoreboardStream.cpp" />
+    <ClCompile Include="Physics\PlayerBody.cpp" />
+    <ClCompile Include="Physics\StaticFieldCollision.cpp" />
+    <ClCompile Include="Settings\PlayerBodySettingsSerializer.cpp" />
+    <ClCompile Include="World\LagCompensation.cpp" />
+    <ClCompile Include="World\GameCollisionLayers.cpp" />
+    <ClCompile Include="World\PlayerHistory.cpp" />
+    <ClCompile Include="World\PlayerStateComponent.cpp" />
+    <ClCompile Include="World\Simulation.cpp" />
+    <ClCompile Include="World\WorldSnapshotBuilder.cpp" />
+    <ClCompile Include="World\Map\MapData.cpp" />
+    <ClCompile Include="World\Map\MapDownloadCache.cpp" />
+    <ClCompile Include="World\Map\MapSha256.cpp" />
+    <ClCompile Include="World\Map\MapDataSerializer.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\HKengine\HKengine.vcxproj">
+      <Project>{6a5459b5-9d94-4f87-a37a-3acc1ab17184}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

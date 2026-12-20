@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- ロビー単独試験でも本体と同じ配信マップ検証をリンクします。 -->
+  <PropertyGroup><LobbyMapRoot>$(MSBuildThisFileDirectory)..\..\..\</LobbyMapRoot></PropertyGroup>
+  <ItemDefinitionGroup><ClCompile><AdditionalIncludeDirectories>$(LobbyMapRoot);$(LobbyMapRoot)HKengine\99-ThirdParty\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories></ClCompile></ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="$(LobbyMapRoot)HKGameShared\World\Map\MapData.cpp" />
+    <ClCompile Include="$(LobbyMapRoot)HKGameShared\World\Map\MapDataSerializer.cpp" />
+    <ClCompile Include="$(LobbyMapRoot)HKGameShared\World\Map\MapDownloadCache.cpp" />
+    <ClCompile Include="$(LobbyMapRoot)HKGameShared\World\Map\MapSha256.cpp" />
+    <ClCompile Include="$(LobbyMapRoot)HKGameShared\Physics\PlayerBody.cpp" />
+    <ClCompile Include="$(LobbyMapRoot)HKengine\08-Platform\DataPathResolver.cpp" />
+  </ItemGroup>
+</Project>

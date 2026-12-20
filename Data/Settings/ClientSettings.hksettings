@@ -1,0 +1,9 @@
+HKCLIENT_SETTINGS 2
+select_profile 2
+profile 2
+lobby_url "tcp://127.0.0.1:28081"
+server_address "127.0.0.1"
+server_ipv6_address ""
+server_ipv4_address "127.0.0.1"
+server_port 28015
+end_profile

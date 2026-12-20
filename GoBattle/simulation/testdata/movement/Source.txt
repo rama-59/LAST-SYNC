@@ -1,0 +1,11 @@
+Movement golden inputs
+
+Source commit: 1627bf729f6a6c55fa82cd8b417dd89d0ac111dc
+The eight map files and PlayerBody.hksettings are byte-for-byte copies from
+the commit that introduced ../movement-cpp.json. JSON paths record their
+original locations; TestMovementGoldenFixtures loads these snapshots by name.
+The saved fingerprints and trajectories are unchanged. No external executable
+or compiler is needed to run this Go regression test.
+
+Do not replace these files with edited shipping maps independently of the
+golden trajectories. TestShippedMapsLoad separately validates current Data maps.

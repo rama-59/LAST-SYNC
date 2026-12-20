@@ -1,0 +1,12 @@
+[
+  {"id": "copper-yard", "label": "Copper Yard", "path": "CopperYard.hkmap", "modes": [1, 2, 3]},
+  {"id": "solstice-court", "label": "Solstice Court", "path": "SolsticeCourt.hkmap", "modes": [1, 2, 3]},
+  {"id": "copper-yard-wide", "label": "Copper Yard Wide", "path": "CopperYardWide.hkmap", "modes": [1, 2, 3]},
+  {"id": "solstice-court-wide", "label": "Solstice Court Wide", "path": "SolsticeCourtWide.hkmap", "modes": [1, 2, 3]},
+  {"id": "meridian-research", "label": "Meridian Research", "path": "MeridianResearch.hkmap", "modes": [1, 2, 3]},
+  {"id": "crosswind-terminal", "label": "Crosswind Terminal", "path": "CrosswindTerminal.hkmap", "modes": [1, 2, 3]},
+  {"id": "copper-basin-100", "label": "Copper Basin 100", "path": "CopperBasin100.hkmap", "modes": [5]},
+  {"id": "ember-ravine", "label": "Ember Ravine", "path": "EmberRavine.hkmap", "modes": [1, 2, 3, 4]},
+  {"id": "tidal-terrace", "label": "Tidal Terrace", "path": "TidalTerrace.hkmap", "modes": [1, 2, 3, 4]},
+  {"id": "shale-delta-100", "label": "Shale Delta 100", "path": "ShaleDelta100.hkmap", "modes": [5]}
+]

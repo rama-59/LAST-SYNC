@@ -1,0 +1,388 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{6a5459b5-9d94-4f87-a37a-3acc1ab17184}</ProjectGuid>
+    <RootNamespace>HKengine</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)99-ThirdParty\Include;$(ProjectDir)99-ThirdParty\Include\imgui;$(ProjectDir)99-ThirdParty\Include\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)99-ThirdParty\Include;$(ProjectDir)99-ThirdParty\Include\imgui;$(ProjectDir)99-ThirdParty\Include\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)99-ThirdParty\Include;$(ProjectDir)99-ThirdParty\Include\imgui;$(ProjectDir)99-ThirdParty\Include\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)99-ThirdParty\Include;$(ProjectDir)99-ThirdParty\Include\imgui;$(ProjectDir)99-ThirdParty\Include\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="14-Audio\AudioSystem.h" />
+    <ClInclude Include="14-Audio\AudioMath.h" />
+    <ClInclude Include="14-Audio\WaveFile.h" />
+    <ClInclude Include="10-Resource\ModelPresentationStore.h" />
+    <ClInclude Include="10-Resource\EditorModelHistoryStore.h" />
+    <ClInclude Include="10-Resource\AnimationSourceStore.h" />
+    <ClInclude Include="10-Resource\ShaderIncludeHandler.h" />
+    <ClInclude Include="10-Resource\ShaderLibrary.h" />
+    <ClInclude Include="10-Resource\AttachmentOffsetStore.h" />
+    <ClInclude Include="10-Resource\ClipAttachmentStore.h" />
+    <ClInclude Include="10-Resource\BoneCorrectionStore.h" />
+    <ClInclude Include="01-Core\ClientId.h" />
+    <ClInclude Include="01-Core\UserId.h" />
+    <ClInclude Include="01-Core\ObjectId.h" />
+    <ClInclude Include="02-Debug\DebugGuiSystem.h" />
+    <ClInclude Include="02-Debug\ImGuiFontCandidates.h" />
+    <ClInclude Include="02-Debug\ImGuiFontLoader.h" />
+    <ClInclude Include="02-Debug\CrashHandler.h" />
+    <ClInclude Include="02-Debug\Logger.h" />
+    <ClInclude Include="03-Math\Quaternion.h" />
+    <ClInclude Include="03-Math\RotationMath.h" />
+    <ClInclude Include="03-Math\Vector.h" />
+    <ClInclude Include="04-Time\TimeSystem.h" />
+    <ClInclude Include="09-Collision\CollisionMath3D.h" />
+    <ClInclude Include="09-Collision\CollisionPrimitive3D.h" />
+    <ClInclude Include="09-Collision\CollisionSystem3D.h" />
+    <ClInclude Include="12-Network\Connection\ConnectionControlMessages.h" />
+    <ClInclude Include="12-Network\INetworkTransport.h" />
+    <ClInclude Include="12-Network\LoopbackTransport.h" />
+    <ClInclude Include="12-Network\Reliable\SequenceNumber.h" />
+    <ClInclude Include="12-Network\Reliable\ReliableChannel.h" />
+    <ClInclude Include="12-Network\Reliable\ReliableTransport.h" />
+    <ClInclude Include="12-Network\NetworkEndpoint.h" />
+    <ClInclude Include="12-Network\NetworkProtocol.h" />
+    <ClInclude Include="12-Network\UserName.h" />
+    <ClInclude Include="07-Application\EngineRuntime.h" />
+    <ClInclude Include="08-Platform\WindowSystem.h" />
+    <ClInclude Include="08-Platform\WindowGridLayout.h" />
+    <ClInclude Include="08-Platform\DataPathResolver.h" />
+    <ClInclude Include="06-World\TransformSnapshot.h" />
+    <ClInclude Include="11-Component\01-Collider\01-Plane\PlaneCollider3DComponent.h" />
+    <ClInclude Include="11-Component\01-Collider\02-Cube\CubeCollider3DComponent.h" />
+    <ClInclude Include="11-Component\01-Collider\03-Sphere\SphereCollider3DComponent.h" />
+    <ClInclude Include="11-Component\01-Collider\04-Capsule\CapsuleCollider3DComponent.h" />
+    <ClInclude Include="11-Component\01-Collider\05-Cylinder\CylinderCollider3DComponent.h" />
+    <ClInclude Include="11-Component\01-Collider\Collider3DComponent.h" />
+    <ClInclude Include="11-Component\01-Collider\CollisionLayer.h" />
+    <ClInclude Include="11-Component\Component.h" />
+    <ClInclude Include="06-World\GameObject.h" />
+    <ClInclude Include="06-World\GameWorld.h" />
+    <ClInclude Include="06-World\KinematicMotionState3D.h" />
+    <ClInclude Include="05-Input\KeyboardInput.h" />
+    <ClInclude Include="13-Render\RenderSystem.h" />
+    <ClInclude Include="13-Render\RenderView.h" />
+    <ClInclude Include="13-Render\Camera\SceneCamera.h" />
+    <ClInclude Include="13-Render\Core\ModelShader.h" />
+    <ClInclude Include="13-Render\Core\SceneLighting.h" />
+    <ClInclude Include="13-Render\Core\PostProcess.h" />
+    <ClInclude Include="13-Render\Core\ShadowConstants.h" />
+    <ClInclude Include="13-Render\Core\ShadowMath.h" />
+    <ClInclude Include="13-Render\Core\ShadowMap.h" />
+    <ClInclude Include="13-Render\Core\ModelSkinning.h" />
+    <ClInclude Include="13-Render\Core\ModelDrawBounds.h" />
+    <ClInclude Include="13-Render\Core\ModelPresentation.h" />
+    <ClInclude Include="13-Render\Core\SkinnedModelInstance.h" />
+    <ClInclude Include="13-Render\Core\ScreenQuad.h" />
+    <ClInclude Include="13-Render\AnimationSystem.h" />
+    <ClInclude Include="11-Component\02-Renderer\RendererComponent.h" />
+    <ClInclude Include="11-Component\02-Renderer\BoxRendererComponent.h" />
+    <ClInclude Include="11-Component\02-Renderer\ConeRendererComponent.h" />
+    <ClInclude Include="11-Component\02-Renderer\CylinderRendererComponent.h" />
+    <ClInclude Include="11-Component\02-Renderer\SphereRendererComponent.h" />
+    <ClInclude Include="11-Component\02-Renderer\ModelRendererComponent.h" />
+    <ClInclude Include="13-Render\Core\DirectX.h" />
+    <ClInclude Include="13-Render\Core\Texture.h" />
+    <ClInclude Include="13-Render\Core\Shader.h" />
+    <ClInclude Include="13-Render\Core\MeshBuffer.h" />
+    <ClInclude Include="13-Render\Core\Geometory.h" />
+    <ClInclude Include="13-Render\Core\Model.h" />
+    <ClInclude Include="10-Resource\ResourcePaths.h" />
+    <ClInclude Include="10-Resource\TextureCache.h" />
+    <ClInclude Include="10-Resource\ModelCache.h" />
+    <ClInclude Include="13-Render\Camera\CameraBase.h" />
+    <ClInclude Include="06-World\Transform.h" />
+    <ClInclude Include="12-Network\NullTransport.h" />
+    <ClInclude Include="12-Network\LossyTransport.h" />
+    <ClInclude Include="12-Network\Packet\PacketType.h" />
+    <ClInclude Include="12-Network\Serializer\ByteReader.h" />
+    <ClInclude Include="12-Network\Serializer\ByteWriter.h" />
+    <ClInclude Include="12-Network\Packet\PacketHeaderSerializer.h" />
+    <ClInclude Include="12-Network\Serializer\HandshakeSerializer.h" />
+    <ClInclude Include="12-Network\Serializer\ConnectionControlSerializer.h" />
+    <ClInclude Include="12-Network\Serializer\ReliableBundleSerializer.h" />
+    <ClInclude Include="12-Network\UDPTransport\UdpTransport.h" />
+    <ClInclude Include="99-ThirdParty\Include\imgui\backends\imgui_impl_dx11.h" />
+    <ClInclude Include="99-ThirdParty\Include\imgui\backends\imgui_impl_win32.h" />
+    <ClInclude Include="99-ThirdParty\Include\imgui\imconfig.h" />
+    <ClInclude Include="99-ThirdParty\Include\imgui\imgui.h" />
+    <ClInclude Include="99-ThirdParty\Include\imgui\imgui_internal.h" />
+    <ClInclude Include="99-ThirdParty\Include\imgui\imstb_rectpack.h" />
+    <ClInclude Include="99-ThirdParty\Include\imgui\imstb_textedit.h" />
+    <ClInclude Include="99-ThirdParty\Include\imgui\imstb_truetype.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="14-Audio\AudioSystem.cpp" />
+    <ClCompile Include="14-Audio\AudioMath.cpp" />
+    <ClCompile Include="14-Audio\WaveFile.cpp" />
+    <ClCompile Include="10-Resource\ModelPresentationStore.cpp" />
+    <ClCompile Include="10-Resource\EditorModelHistoryStore.cpp" />
+    <ClCompile Include="10-Resource\AnimationSourceStore.cpp" />
+    <ClCompile Include="10-Resource\ShaderIncludeHandler.cpp" />
+    <ClCompile Include="10-Resource\ShaderLibrary.cpp" />
+    <ClCompile Include="10-Resource\AttachmentOffsetStore.cpp" />
+    <ClCompile Include="10-Resource\ClipAttachmentStore.cpp" />
+    <ClCompile Include="10-Resource\BoneCorrectionStore.cpp" />
+    <ClCompile Include="02-Debug\DebugGuiSystem.cpp" />
+    <ClCompile Include="02-Debug\ImGuiFontCandidates.cpp" />
+    <ClCompile Include="02-Debug\ImGuiFontLoader.cpp" />
+    <ClCompile Include="02-Debug\CrashHandler.cpp" />
+    <ClCompile Include="01-Core\UserId.cpp" />
+    <ClCompile Include="02-Debug\Logger.cpp" />
+    <ClCompile Include="04-Time\TimeSystem.cpp" />
+    <ClCompile Include="09-Collision\CollisionMath3D.cpp" />
+    <ClCompile Include="09-Collision\CollisionSystem3D.cpp" />
+    <ClCompile Include="12-Network\Serializer\ConnectionControlSerializer.cpp" />
+    <ClCompile Include="12-Network\LoopbackTransport.cpp" />
+    <ClCompile Include="07-Application\EngineRuntime.cpp" />
+    <ClCompile Include="08-Platform\WindowSystem.cpp" />
+    <ClCompile Include="08-Platform\DataPathResolver.cpp" />
+    <ClCompile Include="11-Component\01-Collider\01-Plane\PlaneCollider3DComponent.cpp" />
+    <ClCompile Include="11-Component\01-Collider\02-Cube\CubeCollider3DComponent.cpp" />
+    <ClCompile Include="11-Component\01-Collider\03-Sphere\SphereCollider3DComponent.cpp" />
+    <ClCompile Include="11-Component\01-Collider\04-Capsule\CapsuleCollider3DComponent.cpp" />
+    <ClCompile Include="11-Component\01-Collider\05-Cylinder\CylinderCollider3DComponent.cpp" />
+    <ClCompile Include="11-Component\01-Collider\Collider3DComponent.cpp" />
+    <ClCompile Include="11-Component\Component.cpp" />
+    <ClCompile Include="06-World\GameObject.cpp" />
+    <ClCompile Include="06-World\GameWorld.cpp" />
+    <ClCompile Include="05-Input\KeyboardInput.cpp" />
+    <ClCompile Include="13-Render\RenderSystem.cpp" />
+    <ClCompile Include="13-Render\RenderView.cpp" />
+    <ClCompile Include="13-Render\Camera\SceneCamera.cpp" />
+    <ClCompile Include="13-Render\Core\ModelShader.cpp" />
+    <ClCompile Include="13-Render\Core\ShadowMath.cpp" />
+    <ClCompile Include="13-Render\Core\ShadowMap.cpp" />
+    <ClCompile Include="13-Render\Core\PostProcess.cpp" />
+    <ClCompile Include="13-Render\Core\ScreenQuad.cpp" />
+    <ClCompile Include="13-Render\Core\SkinnedModelInstance.cpp" />
+    <ClCompile Include="13-Render\AnimationSystem.cpp" />
+    <ClCompile Include="11-Component\02-Renderer\RendererComponent.cpp" />
+    <ClCompile Include="11-Component\02-Renderer\BoxRendererComponent.cpp" />
+    <ClCompile Include="11-Component\02-Renderer\ConeRendererComponent.cpp" />
+    <ClCompile Include="11-Component\02-Renderer\CylinderRendererComponent.cpp" />
+    <ClCompile Include="11-Component\02-Renderer\SphereRendererComponent.cpp" />
+    <ClCompile Include="11-Component\02-Renderer\ModelRendererComponent.cpp" />
+    <ClCompile Include="13-Render\Core\DirectX.cpp" />
+    <ClCompile Include="13-Render\Core\Texture.cpp" />
+    <ClCompile Include="13-Render\Core\Shader.cpp" />
+    <ClCompile Include="13-Render\Core\MeshBuffer.cpp" />
+    <ClCompile Include="13-Render\Core\Geometory.cpp" />
+    <ClCompile Include="13-Render\Core\Model.cpp" />
+    <ClCompile Include="10-Resource\ResourcePaths.cpp" />
+    <ClCompile Include="10-Resource\JsonStoreSupport.cpp" />
+    <ClCompile Include="09-Collision\CollisionShape3D.cpp" />
+    <ClInclude Include="09-Collision\CollisionShape3D.h" />
+    <ClInclude Include="10-Resource\JsonStoreSupport.h" />
+    <ClCompile Include="10-Resource\TextureCache.cpp" />
+    <ClCompile Include="10-Resource\ModelCache.cpp" />
+    <ClCompile Include="13-Render\Camera\CameraBase.cpp" />
+    <ClCompile Include="12-Network\NullTransport.cpp" />
+    <ClCompile Include="12-Network\LossyTransport.cpp" />
+    <ClInclude Include="12-Network\Packet\PacketHeader.h" />
+    <ClCompile Include="12-Network\Serializer\ByteReader.cpp" />
+    <ClCompile Include="12-Network\Serializer\ByteWriter.cpp" />
+    <ClCompile Include="12-Network\Packet\PacketHeaderSerializer.cpp" />
+    <ClCompile Include="12-Network\Serializer\HandshakeSerializer.cpp" />
+    <ClCompile Include="12-Network\Serializer\ReliableBundleSerializer.cpp" />
+    <ClCompile Include="12-Network\Reliable\ReliableChannel.cpp" />
+    <ClCompile Include="12-Network\Reliable\ReliableTransport.cpp" />
+    <ClCompile Include="12-Network\UDPTransport\UdpTransport.cpp" />
+    <ClCompile Include="99-ThirdParty\Include\imgui\backends\imgui_impl_dx11.cpp" />
+    <ClCompile Include="99-ThirdParty\Include\imgui\backends\imgui_impl_win32.cpp" />
+    <ClCompile Include="99-ThirdParty\Include\imgui\imgui.cpp" />
+    <ClCompile Include="99-ThirdParty\Include\imgui\imgui_draw.cpp" />
+    <ClCompile Include="99-ThirdParty\Include\imgui\imgui_tables.cpp" />
+    <ClCompile Include="99-ThirdParty\Include\imgui\imgui_widgets.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ClassDiagram.cd" />
+    <None Include="..\Data\Shaders\VS\VS_Model.hlsl" />
+    <None Include="..\Data\Shaders\VS\VS_ModelSkinned.hlsl" />
+    <None Include="..\Data\Shaders\PS\PS_Model.hlsl" />
+    <None Include="..\Data\Shaders\PS\PS_ModelOutline.hlsl" />
+    <None Include="..\Data\Shaders\VS\VS_Geometory.hlsl" />
+    <None Include="..\Data\Shaders\PS\PS_Geometory.hlsl" />
+    <None Include="..\Data\Shaders\Common.hlsli" />
+    <None Include="..\Data\Shaders\Shadow.hlsli" />
+    <None Include="..\Data\Shaders\VS\VS_ShadowDepth.hlsl" />
+    <None Include="..\Data\Shaders\VS\VS_ShadowDepthSkinned.hlsl" />
+    <None Include="..\Data\Shaders\VS\VS_Screen.hlsl" />
+    <None Include="..\Data\Shaders\PS\PS_ScreenCopy.hlsl" />
+    <None Include="..\Data\Shaders\PS\PS_ScreenGrayscale.hlsl" />
+    <None Include="..\Data\Shaders\PS\PS_ScreenVignette.hlsl" />
+  </ItemGroup>
+  <Import Project="99-ThirdParty\Assimp\Assimp.targets" Condition="'$(Platform)'=='x64'" />
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ItemGroup>
+    <ClCompile Include="12-Network\Address\AddressResolver.cpp" />
+    <ClInclude Include="12-Network\Address\AddressResolver.h" />
+    <ClCompile Include="12-Network\Address\EndpointCandidateSet.cpp" />
+    <ClInclude Include="12-Network\Address\EndpointCandidateSet.h" />
+    <ClInclude Include="12-Network\Address\ListenAddressMode.h" />
+    <ClCompile Include="12-Network\Address\SocketAddressUtility.cpp" />
+    <ClInclude Include="12-Network\Address\SocketAddressUtility.h" />
+    <ClInclude Include="12-Network\PortMapping\IPortMapper.h" />
+    <ClCompile Include="12-Network\PortMapping\LocalAddressQuery.cpp" />
+    <ClInclude Include="12-Network\PortMapping\LocalAddressQuery.h" />
+    <ClCompile Include="12-Network\PortMapping\NetworkAddressClassifier.cpp" />
+    <ClInclude Include="12-Network\PortMapping\NetworkAddressClassifier.h" />
+    <ClCompile Include="12-Network\PortMapping\PortMappingService.cpp" />
+    <ClInclude Include="12-Network\PortMapping\PortMappingService.h" />
+    <ClCompile Include="12-Network\PortMapping\UpnpPortMapper.cpp" />
+    <ClInclude Include="12-Network\PortMapping\UpnpPortMapper.h" />
+    <ClInclude Include="12-Network\PortMapping\IIPv6PinholeMapper.h" />
+    <ClInclude Include="12-Network\PortMapping\UpnpIPv6PinholeMapper.h" />
+    <ClCompile Include="12-Network\PortMapping\UpnpIPv6PinholeMapper.cpp" />
+    <ClInclude Include="12-Network\PortMapping\IPv6PinholeService.h" />
+    <ClCompile Include="12-Network\PortMapping\IPv6PinholeService.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="12-Network\Address\SocketEndpointKey.h" />
+  </ItemGroup>
+</Project>

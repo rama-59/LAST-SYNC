@@ -1,0 +1,184 @@
+{
+  "retrieved": "2026-10-02",
+  "author": "Kenney",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "sources": [
+    {
+      "kit": "industrial",
+      "page": "https://kenney.nl/assets/city-kit-industrial",
+      "download": "https://kenney.nl/media/pages/assets/city-kit-industrial/0ec35b139d-1788171848/kenney_city-kit-industrial_2.0.zip",
+      "zip_sha256": "5b381164e5760f3830a2dbee43b972deee38b2a695d091b56e238ab2910c96d2"
+    },
+    {
+      "kit": "nature",
+      "page": "https://kenney.nl/assets/nature-kit",
+      "download": "https://kenney.nl/media/pages/assets/nature-kit/37ac38a37b-1677698939/kenney_nature-kit.zip",
+      "zip_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d"
+    },
+    {
+      "kit": "space-station",
+      "page": "https://kenney.nl/assets/space-station-kit",
+      "download": "https://kenney.nl/media/pages/assets/space-station-kit/6475288f2e-1712749919/kenney_space-station-kit.zip",
+      "zip_sha256": "215e79bd5415cff93665183390f0343ed9acf87780306331013b78520170c6d8"
+    }
+  ],
+  "files": [
+    {
+      "path": "Data/Models/Portfolio/industrial/building-a.mtl",
+      "sha256": "b7545e693bc7154f752f3d87798cbd41bce92c35b018eb5621ce8780fbf08bd4"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/building-a.obj",
+      "sha256": "68416536c00c523126ef94f6dec3ce194d1154f95b82f8b1a5f68b89214e4cad"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/building-c.mtl",
+      "sha256": "b7545e693bc7154f752f3d87798cbd41bce92c35b018eb5621ce8780fbf08bd4"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/building-c.obj",
+      "sha256": "9f5d1490becbfb66c420376a893422745be669be1b5102872d0d02cc8882b745"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/building-f.mtl",
+      "sha256": "b7545e693bc7154f752f3d87798cbd41bce92c35b018eb5621ce8780fbf08bd4"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/building-f.obj",
+      "sha256": "773187d9fcaaa7c9f4db3e6d9a644e6a7ef3c237cfc6ea654fa0a9f866fa623d"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/building-j.mtl",
+      "sha256": "b7545e693bc7154f752f3d87798cbd41bce92c35b018eb5621ce8780fbf08bd4"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/building-j.obj",
+      "sha256": "4591036691c7daa658dd7c06827ab9bea11ff21eb15f39ad8410840e9e2c5378"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/chimney-large.mtl",
+      "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/chimney-large.obj",
+      "sha256": "5ab252c50ee4e5d8a4a849bcd3ca7c2b501f415b81d0ab1ab3612c78968f1d3b"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/detail-tank-large.mtl",
+      "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/detail-tank-large.obj",
+      "sha256": "5dba8b10e4a0c81879820429b902e03e3aab257af86774af522465d603a9b05f"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/detail-tank.mtl",
+      "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/detail-tank.obj",
+      "sha256": "ac1b6ca7121c18e6aed4c3788cc85026cc3ae13e2b56726b0fc8b0c4ba795d06"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/License.txt",
+      "sha256": "60a8c5c31191256ec9779dc18745dea6d69c46f4b29703459ce064c1765a59ea"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/shipping-container-a.mtl",
+      "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/shipping-container-a.obj",
+      "sha256": "fe32a721945859cbaf4719075c70d42de4190b55e28513b4b4ded14a33bff8b5"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/solar-panel-landscape-group.mtl",
+      "sha256": "b7545e693bc7154f752f3d87798cbd41bce92c35b018eb5621ce8780fbf08bd4"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/solar-panel-landscape-group.obj",
+      "sha256": "009b212f624d98949a71f3c0c725f2710259d987ca7e92a5e6ac644014b1e2f2"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/Textures/colormap.png",
+      "sha256": "950f4f891ebd05a2affac810e6eeb0fea1511bc39039b65a3cbf2e17d17bc6a2"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/water-tower.mtl",
+      "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+    },
+    {
+      "path": "Data/Models/Portfolio/industrial/water-tower.obj",
+      "sha256": "1c76796b7c2c49cd4d4c0391b0ad60b7201f17bff22d74ed3b7ed8d19f9135d5"
+    },
+    {
+      "path": "Data/Models/Portfolio/nature/flower_yellowA.mtl",
+      "sha256": "ca4a55c6fd87ce8026d1a8beba9c87fb88b22dff30619f8b80d329a6116cdbc9"
+    },
+    {
+      "path": "Data/Models/Portfolio/nature/flower_yellowA.obj",
+      "sha256": "09a81fe229ab3d60e7c3a080b39d9cbbe379af44ce4b646139c2081550692cb2"
+    },
+    {
+      "path": "Data/Models/Portfolio/nature/License.txt",
+      "sha256": "cb96b75e3560ac78d7a53ce6f083f4cdb5c53faea6141b62d63458dcfe1e4b9d"
+    },
+    {
+      "path": "Data/Models/Portfolio/nature/plant_bushDetailed.mtl",
+      "sha256": "b186368ad09ddb6673f90f63c45ecac3f793b36fe14f96bd62e6d44922e7e874"
+    },
+    {
+      "path": "Data/Models/Portfolio/nature/plant_bushDetailed.obj",
+      "sha256": "f657029e99a52f6933389c8d445699d352102990af574cfe190f4ec746de0b7d"
+    },
+    {
+      "path": "Data/Models/Portfolio/nature/tree_oak.mtl",
+      "sha256": "0d90ca9c9ac521fcc0a0889ac1aca36f6e4b4ab6cd6975c337ecaf764f08e2e7"
+    },
+    {
+      "path": "Data/Models/Portfolio/nature/tree_oak.obj",
+      "sha256": "1a1dba69f49a454492db2413110e0867dc6dc3d5fe412d2499047625c93a3c06"
+    },
+    {
+      "path": "Data/Models/Portfolio/nature/tree_small.mtl",
+      "sha256": "2f754b719f8d7902d7940fe5f5216fe24cfaf0f021ce3533cace85cee7d0ce44"
+    },
+    {
+      "path": "Data/Models/Portfolio/nature/tree_small.obj",
+      "sha256": "6de93224609f4430626eeff88a7692d36d48232546a9e503a773f9200f334a80"
+    },
+    {
+      "path": "Data/Models/Portfolio/space-station/container-tall.mtl",
+      "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+    },
+    {
+      "path": "Data/Models/Portfolio/space-station/container-tall.obj",
+      "sha256": "27c103e6165d93fd13fdcd34c423cd809096fa7f54d6bd49808b64983163ec29"
+    },
+    {
+      "path": "Data/Models/Portfolio/space-station/License.txt",
+      "sha256": "e8de83b5cb2f01810e32f07691cb1dcf9494dc4a7f8cce0ec8175dfb8c5d98d9"
+    },
+    {
+      "path": "Data/Models/Portfolio/space-station/Textures/colormap.png",
+      "sha256": "6ca023be9f12e8c2358fcf94320c8a894b4c05a3dd0bad1f5c268312053caca1"
+    },
+    {
+      "path": "Data/Models/Portfolio/space-station/wall-pillar.mtl",
+      "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+    },
+    {
+      "path": "Data/Models/Portfolio/space-station/wall-pillar.obj",
+      "sha256": "d5e4751f46fb7a2429438a8e408bfb635087febd2dae20dd5426171825d31856"
+    },
+    {
+      "path": "Data/Models/Portfolio/space-station/wall.mtl",
+      "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+    },
+    {
+      "path": "Data/Models/Portfolio/space-station/wall.obj",
+      "sha256": "fc1d90eb3514244fd7cbc3d6e42b172894fb5b6ec0e2f8f792fa225938fd1c94"
+    }
+  ]
+}

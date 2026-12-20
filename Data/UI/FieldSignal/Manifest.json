@@ -1,0 +1,387 @@
+{
+  "theme": "FieldSignal",
+  "canvas": {
+    "referenceWidth": 1920,
+    "referenceHeight": 1080
+  },
+  "assets": [
+    {
+      "id": "PrimaryNormal",
+      "svg": "PrimaryNormal.svg",
+      "png": "PrimaryNormal.png",
+      "width": 512,
+      "height": 96,
+      "purposeJa": "主操作ボタン・通常",
+      "nineSlice": {
+        "left": 64,
+        "top": 38,
+        "right": 64,
+        "bottom": 38
+      },
+      "anchor": "center"
+    },
+    {
+      "id": "PrimaryHover",
+      "svg": "PrimaryHover.svg",
+      "png": "PrimaryHover.png",
+      "width": 512,
+      "height": 96,
+      "purposeJa": "主操作ボタン・ホバー",
+      "nineSlice": {
+        "left": 64,
+        "top": 38,
+        "right": 64,
+        "bottom": 38
+      },
+      "anchor": "center"
+    },
+    {
+      "id": "PrimaryPressed",
+      "svg": "PrimaryPressed.svg",
+      "png": "PrimaryPressed.png",
+      "width": 512,
+      "height": 96,
+      "purposeJa": "主操作ボタン・押下",
+      "nineSlice": {
+        "left": 64,
+        "top": 38,
+        "right": 64,
+        "bottom": 38
+      },
+      "anchor": "center"
+    },
+    {
+      "id": "PrimaryDisabled",
+      "svg": "PrimaryDisabled.svg",
+      "png": "PrimaryDisabled.png",
+      "width": 512,
+      "height": 96,
+      "purposeJa": "主操作ボタン・無効",
+      "nineSlice": {
+        "left": 64,
+        "top": 38,
+        "right": 64,
+        "bottom": 38
+      },
+      "anchor": "center"
+    },
+    {
+      "id": "SecondaryNormal",
+      "svg": "SecondaryNormal.svg",
+      "png": "SecondaryNormal.png",
+      "width": 512,
+      "height": 96,
+      "purposeJa": "副操作ボタン・通常",
+      "nineSlice": {
+        "left": 64,
+        "top": 38,
+        "right": 64,
+        "bottom": 38
+      },
+      "anchor": "center"
+    },
+    {
+      "id": "SecondaryHover",
+      "svg": "SecondaryHover.svg",
+      "png": "SecondaryHover.png",
+      "width": 512,
+      "height": 96,
+      "purposeJa": "副操作ボタン・ホバー",
+      "nineSlice": {
+        "left": 64,
+        "top": 38,
+        "right": 64,
+        "bottom": 38
+      },
+      "anchor": "center"
+    },
+    {
+      "id": "SecondaryPressed",
+      "svg": "SecondaryPressed.svg",
+      "png": "SecondaryPressed.png",
+      "width": 512,
+      "height": 96,
+      "purposeJa": "副操作ボタン・押下",
+      "nineSlice": {
+        "left": 64,
+        "top": 38,
+        "right": 64,
+        "bottom": 38
+      },
+      "anchor": "center"
+    },
+    {
+      "id": "SecondaryDisabled",
+      "svg": "SecondaryDisabled.svg",
+      "png": "SecondaryDisabled.png",
+      "width": 512,
+      "height": 96,
+      "purposeJa": "副操作ボタン・無効",
+      "nineSlice": {
+        "left": 64,
+        "top": 38,
+        "right": 64,
+        "bottom": 38
+      },
+      "anchor": "center"
+    },
+    {
+      "id": "Panel",
+      "svg": "Panel.svg",
+      "png": "Panel.png",
+      "width": 640,
+      "height": 256,
+      "purposeJa": "HUD情報パネル",
+      "nineSlice": {
+        "left": 96,
+        "top": 64,
+        "right": 96,
+        "bottom": 64
+      },
+      "anchor": "center"
+    },
+    {
+      "id": "Dialog",
+      "svg": "Dialog.svg",
+      "png": "Dialog.png",
+      "width": 768,
+      "height": 480,
+      "purposeJa": "メニュー対話パネル",
+      "nineSlice": {
+        "left": 96,
+        "top": 64,
+        "right": 96,
+        "bottom": 64
+      },
+      "anchor": "center"
+    },
+    {
+      "id": "HpTrack",
+      "svg": "HpTrack.svg",
+      "png": "HpTrack.png",
+      "width": 360,
+      "height": 32,
+      "purposeJa": "HPバー背景",
+      "stretch": "horizontal",
+      "anchor": "left"
+    },
+    {
+      "id": "HpFill",
+      "svg": "HpFill.svg",
+      "png": "HpFill.png",
+      "width": 360,
+      "height": 32,
+      "purposeJa": "HPバー残量",
+      "stretch": "horizontal",
+      "anchor": "left"
+    },
+    {
+      "id": "ReloadTrack",
+      "svg": "ReloadTrack.svg",
+      "png": "ReloadTrack.png",
+      "width": 240,
+      "height": 24,
+      "purposeJa": "再装填ゲージ背景",
+      "stretch": "horizontal",
+      "anchor": "left"
+    },
+    {
+      "id": "ReloadFill",
+      "svg": "ReloadFill.svg",
+      "png": "ReloadFill.png",
+      "width": 240,
+      "height": 24,
+      "purposeJa": "再装填ゲージ進捗",
+      "stretch": "horizontal",
+      "anchor": "left"
+    },
+    {
+      "id": "Crosshair",
+      "svg": "Crosshair.svg",
+      "png": "Crosshair.png",
+      "width": 128,
+      "height": 128,
+      "purposeJa": "照準",
+      "anchor": "center"
+    },
+    {
+      "id": "Hitmarker",
+      "svg": "Hitmarker.svg",
+      "png": "Hitmarker.png",
+      "width": 128,
+      "height": 128,
+      "purposeJa": "命中表示",
+      "anchor": "center"
+    },
+    {
+      "id": "Killmarker",
+      "svg": "Killmarker.svg",
+      "png": "Killmarker.png",
+      "width": 128,
+      "height": 128,
+      "purposeJa": "撃破表示",
+      "anchor": "center"
+    },
+    {
+      "id": "DamageArc",
+      "svg": "DamageArc.svg",
+      "png": "DamageArc.png",
+      "width": 128,
+      "height": 128,
+      "purposeJa": "被弾方向表示",
+      "anchor": "center"
+    },
+    {
+      "id": "CheckOn",
+      "svg": "CheckOn.svg",
+      "png": "CheckOn.png",
+      "width": 64,
+      "height": 64,
+      "purposeJa": "チェック・選択",
+      "anchor": "center"
+    },
+    {
+      "id": "CheckOff",
+      "svg": "CheckOff.svg",
+      "png": "CheckOff.png",
+      "width": 64,
+      "height": 64,
+      "purposeJa": "チェック・未選択",
+      "anchor": "center"
+    },
+    {
+      "id": "SliderTrack",
+      "svg": "SliderTrack.svg",
+      "png": "SliderTrack.png",
+      "width": 320,
+      "height": 32,
+      "purposeJa": "設定スライダー軌道",
+      "stretch": "horizontal",
+      "anchor": "left"
+    },
+    {
+      "id": "SliderKnob",
+      "svg": "SliderKnob.svg",
+      "png": "SliderKnob.png",
+      "width": 64,
+      "height": 64,
+      "purposeJa": "設定スライダーつまみ",
+      "anchor": "center"
+    },
+    {
+      "id": "IconHealth",
+      "svg": "IconHealth.svg",
+      "png": "IconHealth.png",
+      "width": 96,
+      "height": 96,
+      "purposeJa": "回復アイコン",
+      "anchor": "center"
+    },
+    {
+      "id": "IconAmmo",
+      "svg": "IconAmmo.svg",
+      "png": "IconAmmo.png",
+      "width": 96,
+      "height": 96,
+      "purposeJa": "弾薬アイコン",
+      "anchor": "center"
+    },
+    {
+      "id": "IconAudio",
+      "svg": "IconAudio.svg",
+      "png": "IconAudio.png",
+      "width": 96,
+      "height": 96,
+      "purposeJa": "音量アイコン",
+      "anchor": "center"
+    },
+    {
+      "id": "IconSettings",
+      "svg": "IconSettings.svg",
+      "png": "IconSettings.png",
+      "width": 96,
+      "height": 96,
+      "purposeJa": "設定アイコン",
+      "anchor": "center"
+    },
+    {
+      "id": "IconBack",
+      "svg": "IconBack.svg",
+      "png": "IconBack.png",
+      "width": 96,
+      "height": 96,
+      "purposeJa": "戻るアイコン",
+      "anchor": "center"
+    },
+    {
+      "id": "IconPlay",
+      "svg": "IconPlay.svg",
+      "png": "IconPlay.png",
+      "width": 96,
+      "height": 96,
+      "purposeJa": "開始アイコン",
+      "anchor": "center"
+    },
+    {
+      "id": "IconNetwork",
+      "svg": "IconNetwork.svg",
+      "png": "IconNetwork.png",
+      "width": 96,
+      "height": 96,
+      "purposeJa": "通信アイコン",
+      "anchor": "center"
+    },
+    {
+      "id": "IconShield",
+      "svg": "IconShield.svg",
+      "png": "IconShield.png",
+      "width": 96,
+      "height": 96,
+      "purposeJa": "防御アイコン",
+      "anchor": "center"
+    },
+    {
+      "id": "IconTimer",
+      "svg": "IconTimer.svg",
+      "png": "IconTimer.png",
+      "width": 96,
+      "height": 96,
+      "purposeJa": "時間アイコン",
+      "anchor": "center"
+    },
+    {
+      "id": "Badge",
+      "svg": "Badge.svg",
+      "png": "Badge.png",
+      "width": 160,
+      "height": 48,
+      "purposeJa": "状態バッジ",
+      "nineSlice": {
+        "left": 40,
+        "top": 20,
+        "right": 40,
+        "bottom": 20
+      },
+      "anchor": "center"
+    },
+    {
+      "id": "Divider",
+      "svg": "Divider.svg",
+      "png": "Divider.png",
+      "width": 512,
+      "height": 16,
+      "purposeJa": "パネル区切り線",
+      "stretch": "horizontal",
+      "anchor": "center"
+    },
+    {
+      "id": "AmmoSlot",
+      "svg": "AmmoSlot.svg",
+      "png": "AmmoSlot.png",
+      "width": 44,
+      "height": 72,
+      "purposeJa": "弾薬スロット",
+      "anchor": "center"
+    }
+  ]
+}

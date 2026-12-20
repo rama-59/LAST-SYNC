@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Presentation\Visibility" />
+    <Filter Include="Presentation\UI\Frontend">
+      <UniqueIdentifier>{86d2483e-bd61-4764-a569-63b4de740616}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Presentation\Audio">
+      <UniqueIdentifier>{9aeb4198-6dfc-41cb-b4d4-c296dc442a6e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application">
+      <UniqueIdentifier>{EAE2C52B-1CDD-40FC-86C7-5F6BC7C4D789}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Runtime">
+      <UniqueIdentifier>{C6D38256-46CD-4CA3-BAFB-760B50C7A199}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Settings">
+      <UniqueIdentifier>{77CE5E2C-BC48-47F2-A046-548522EC5225}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Profile">
+      <UniqueIdentifier>{88990962-6C4F-4DF0-A60A-16F46F4F5F0D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Network">
+      <UniqueIdentifier>{0D72414B-C645-4732-AF19-DA527E43B7FC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Network\Lobby">
+      <UniqueIdentifier>{7761CC4F-ADAF-46D4-BABC-51C1E04B6559}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Network\Connection">
+      <UniqueIdentifier>{F7EFF7A5-E64E-4962-B2A5-97B36CE06BC1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Network\Replication">
+      <UniqueIdentifier>{9A7DCF9F-1068-4C47-8781-A0679C4D1081}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Network\Replication\Prediction">
+      <UniqueIdentifier>{E831B381-6D5F-4BE3-842F-BF19CE269344}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Network\Replication\Snapshot">
+      <UniqueIdentifier>{157B8A61-F4A8-4FC4-BC7E-1925788BB1CD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Presentation">
+      <UniqueIdentifier>{2FF06734-24DC-46F3-A6E5-448895D6D4D9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Presentation\Player">
+      <UniqueIdentifier>{E5AFCC3E-986C-473F-9A38-A70B921631F1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Presentation\Player\Animation">
+      <UniqueIdentifier>{142FE5B2-CB55-4BF3-AE60-3D571C90DDAB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Presentation\Player\Rendering">
+      <UniqueIdentifier>{170696EE-631C-407E-8D90-3DC2B72659A9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Presentation\Effects">
+      <UniqueIdentifier>{D7FCBA2C-A2E6-49C6-8713-E7FAA28BF6A1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Presentation\UI">
+      <UniqueIdentifier>{9ED25C20-FE02-42CE-B311-F79BEC6B529F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Presentation\UI\Hud">
+      <UniqueIdentifier>{05D3C776-0A70-4B8F-A543-44F4B3EF9746}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Presentation\UI\Layout">
+      <UniqueIdentifier>{5EF7EF89-C75A-4402-AF8A-20EF93A2DE41}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Presentation\UI\Rendering">
+      <UniqueIdentifier>{C4C045CA-95E6-464A-B042-5B830BA13537}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Diagnostics">
+      <UniqueIdentifier>{232B34F9-4538-4DEB-84E2-12AFEE602003}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Diagnostics\DebugUi">
+      <UniqueIdentifier>{842CE518-2A48-4892-A72F-BD7D3A9D9441}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Network\Lobby\ReplayTransfer.h"><Filter>Network\Lobby</Filter></ClInclude>
+    <ClInclude Include="Network\Lobby\ReplayHistory.h"><Filter>Network\Lobby</Filter></ClInclude>
+    <ClInclude Include="Network\Lobby\MatchRejoinStore.h"><Filter>Network\Lobby</Filter></ClInclude>
+    <ClInclude Include="Application\Runtime\MatchReplay.h"><Filter>Application\Runtime</Filter></ClInclude>
+    <ClInclude Include="Presentation\UI\Frontend\FrontendWidgets.h">
+      <Filter>Presentation\UI\Frontend</Filter>
+    </ClInclude>
+    <ClInclude Include="Presentation\UI\Frontend\LobbyView.h">
+      <Filter>Presentation\UI\Frontend</Filter>
+    </ClInclude>
+    <ClInclude Include="Presentation\UI\Frontend\MatchResultView.h">
+      <Filter>Presentation\UI\Frontend</Filter>
+    </ClInclude>
+    <ClInclude Include="Application\Settings\ClientOptionsSerializer.h">
+      <Filter>Application\Settings</Filter>
+    </ClInclude>
+    <ClInclude Include="Application\Settings\ClientOptions.h">
+      <Filter>Application\Settings</Filter>
+    </ClInclude>
+    <ClInclude Include="Application\Runtime\ClientAutoInput.h">
+      <Filter>Application\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="Presentation\UI\Hud\HudFeedback.h">
+      <Filter>Presentation\UI\Hud</Filter>
+    </ClInclude>
+    <ClInclude Include="Presentation\Audio\ClientAudio.h">
+      <Filter>Presentation\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="Presentation\Audio\ClientAudioCues.h">
+      <Filter>Presentation\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="Application\Profile\ClientProfileStore.h">
+      <Filter>Application\Profile</Filter>
+    </ClInclude>
+    <ClInclude Include="Application\Runtime\ClientRuntime.h">
+      <Filter>Application\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="Application\Runtime\ClientRuntimeConstants.h">
+      <Filter>Application\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="Application\Settings\ClientSettings.h">
+      <Filter>Application\Settings</Filter>
+    </ClInclude>
+    <ClInclude Include="Application\Settings\ClientSettingsSerializer.h">
+      <Filter>Application\Settings</Filter>
+    </ClInclude>
+    <ClInclude Include="Diagnostics\DebugUi\ClientDebugGui.h">
+      <Filter>Diagnostics\DebugUi</Filter>
+    </ClInclude>
+    <ClInclude Include="Network\Connection\ClientConnection.h">
+      <Filter>Network\Connection</Filter>
+    </ClInclude>
+    <ClInclude Include="Network\Connection\NetworkQuality.h">
+      <Filter>Network\Connection</Filter>
+    </ClInclude>
+    <ClInclude Include="Network\Lobby\LobbyClient.h">
+      <Filter>Network\Lobby</Filter>
+    </ClInclude>
+    <ClInclude Include="Network\Lobby\LobbyProtocol.h">
+      <Filter>Network\Lobby</Filter>
+    </ClInclude>
+    <ClInclude Include="Network\Lobby\TlsLobbyStream.h">
+      <Filter>Network\Lobby</Filter>
+    </ClInclude>
+    <ClInclude Include="Network\Replication\Prediction\LocalPlayerPrediction.h">
+      <Filter>Network\Replication\Prediction</Filter>
+    </ClInclude>
+    <ClInclude Include="Network\Replication\Snapshot\AdaptiveInterpolationDelay.h">
+      <Filter>Network\Replication\Snapshot</Filter>
+    </ClInclude>
+    <ClInclude Include="Network\Replication\Snapshot\SnapshotApplier.h">
+      <Filter>Network\Replication\Snapshot</Filter>
+    </ClInclude>
+    <ClInclude Include="Presentation\Player\Animation\PlayerActionQueue.h">
+      <Filter>Presentation\Player\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Presentation\Player\Animation\PlayerAnimationResolver.h">
+      <Filter>Presentation\Player\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Presentation\Player\Rendering\PlayerRendererComponent.h">
+      <Filter>Presentation\Player\Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="Presentation\UI\Hud\HudState.h">
+      <Filter>Presentation\UI\Hud</Filter>
+    </ClInclude>
+    <ClInclude Include="Presentation\UI\Hud\BattleRoyaleMap.h">
+      <Filter>Presentation\UI\Hud</Filter>
+    </ClInclude>
+    <ClInclude Include="Presentation\UI\Hud\MatchScoreHud.h">
+      <Filter>Presentation\UI\Hud</Filter>
+    </ClInclude>
+    <ClInclude Include="Presentation\UI\Hud\HudSystem.h">
+      <Filter>Presentation\UI\Hud</Filter>
+    </ClInclude>
+    <ClInclude Include="Presentation\UI\Layout\UiLayout.h">
+      <Filter>Presentation\UI\Layout</Filter>
+    </ClInclude>
+    <ClInclude Include="Presentation\UI\Layout\UiLayoutSerializer.h">
+      <Filter>Presentation\UI\Layout</Filter>
+    </ClInclude>
+    <ClInclude Include="Presentation\UI\Layout\UiRect.h">
+      <Filter>Presentation\UI\Layout</Filter>
+    </ClInclude>
+    <ClInclude Include="Presentation\UI\Rendering\UiRenderer.h">
+      <Filter>Presentation\UI\Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="Presentation\UI\Rendering\UiTextureCache.h">
+      <Filter>Presentation\UI\Rendering</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Network\Lobby\ReplayHistory.cpp"><Filter>Network\Lobby</Filter></ClCompile>
+    <ClCompile Include="Network\Lobby\MatchRejoinStore.cpp"><Filter>Network\Lobby</Filter></ClCompile>
+    <ClCompile Include="Application\Runtime\ClientRuntimeReplay.cpp"><Filter>Application\Runtime</Filter></ClCompile>
+    <ClCompile Include="Application\Runtime\MatchReplay.cpp"><Filter>Application\Runtime</Filter></ClCompile>
+    <ClCompile Include="Presentation\UI\Frontend\FrontendWidgets.cpp">
+      <Filter>Presentation\UI\Frontend</Filter>
+    </ClCompile>
+    <ClCompile Include="Presentation\UI\Frontend\LobbyView.cpp">
+      <Filter>Presentation\UI\Frontend</Filter>
+    </ClCompile>
+    <ClCompile Include="Presentation\UI\Frontend\MatchResultView.cpp">
+      <Filter>Presentation\UI\Frontend</Filter>
+    </ClCompile>
+    <ClCompile Include="Application\Settings\ClientOptionsSerializer.cpp">
+      <Filter>Application\Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="Application\Runtime\ClientAutoInput.cpp">
+      <Filter>Application\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Presentation\UI\Hud\HudFeedback.cpp">
+      <Filter>Presentation\UI\Hud</Filter>
+    </ClCompile>
+    <ClCompile Include="Presentation\Audio\ClientAudio.cpp">
+      <Filter>Presentation\Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="Presentation\Audio\ClientAudioCues.cpp">
+      <Filter>Presentation\Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="Application\Profile\ClientProfileStore.cpp">
+      <Filter>Application\Profile</Filter>
+    </ClCompile>
+    <ClCompile Include="Application\Runtime\ClientRuntime.cpp">
+      <Filter>Application\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Application\Runtime\ClientRuntimeInput.cpp">
+      <Filter>Application\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Application\Runtime\ClientRuntimeNetwork.cpp">
+      <Filter>Application\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Application\Runtime\ClientRuntimeBot.cpp">
+      <Filter>Application\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Application\Runtime\ClientRuntimeGameplay.cpp">
+      <Filter>Application\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Application\Runtime\ClientRuntimeSession.cpp">
+      <Filter>Application\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Application\Runtime\ClientRuntimePlayerPresentation.cpp">
+      <Filter>Application\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Application\Runtime\ClientRuntimeMap.cpp">
+      <Filter>Application\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Application\Runtime\ClientRuntimeFrontend.cpp">
+      <Filter>Application\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Application\Settings\ClientSettingsSerializer.cpp">
+      <Filter>Application\Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="Diagnostics\DebugUi\ClientDebugGui.cpp">
+      <Filter>Diagnostics\DebugUi</Filter>
+    </ClCompile>
+    <ClCompile Include="Network\Connection\ClientConnection.cpp">
+      <Filter>Network\Connection</Filter>
+    </ClCompile>
+    <ClCompile Include="Network\Connection\NetworkQuality.cpp">
+      <Filter>Network\Connection</Filter>
+    </ClCompile>
+    <ClCompile Include="Network\Lobby\LobbyClient.cpp">
+      <Filter>Network\Lobby</Filter>
+    </ClCompile>
+    <ClCompile Include="Network\Lobby\TcpLobbyClient.cpp">
+      <Filter>Network\Lobby</Filter>
+    </ClCompile>
+    <ClCompile Include="Network\Lobby\TlsLobbyStream.cpp">
+      <Filter>Network\Lobby</Filter>
+    </ClCompile>
+    <ClCompile Include="Network\Replication\Prediction\LocalPlayerPrediction.cpp">
+      <Filter>Network\Replication\Prediction</Filter>
+    </ClCompile>
+    <ClCompile Include="Network\Replication\Snapshot\SnapshotApplier.cpp">
+      <Filter>Network\Replication\Snapshot</Filter>
+    </ClCompile>
+    <ClCompile Include="Presentation\Player\Animation\PlayerActionQueue.cpp">
+      <Filter>Presentation\Player\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Presentation\Player\Animation\PlayerAnimationResolver.cpp">
+      <Filter>Presentation\Player\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Presentation\Player\Rendering\PlayerRendererComponent.cpp">
+      <Filter>Presentation\Player\Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="Presentation\UI\Hud\HudState.cpp">
+      <Filter>Presentation\UI\Hud</Filter>
+    </ClCompile>
+    <ClCompile Include="Presentation\UI\Hud\BattleRoyaleMap.cpp">
+      <Filter>Presentation\UI\Hud</Filter>
+    </ClCompile>
+    <ClCompile Include="Presentation\UI\Hud\MatchScoreHud.cpp">
+      <Filter>Presentation\UI\Hud</Filter>
+    </ClCompile>
+    <ClCompile Include="Presentation\UI\Hud\HudSystem.cpp">
+      <Filter>Presentation\UI\Hud</Filter>
+    </ClCompile>
+    <ClCompile Include="Presentation\UI\Layout\UiLayout.cpp">
+      <Filter>Presentation\UI\Layout</Filter>
+    </ClCompile>
+    <ClCompile Include="Presentation\UI\Layout\UiLayoutSerializer.cpp">
+      <Filter>Presentation\UI\Layout</Filter>
+    </ClCompile>
+    <ClCompile Include="Presentation\UI\Layout\UiRect.cpp">
+      <Filter>Presentation\UI\Layout</Filter>
+    </ClCompile>
+    <ClCompile Include="Presentation\UI\Rendering\UiRenderer.cpp">
+      <Filter>Presentation\UI\Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="Presentation\UI\Rendering\UiTextureCache.cpp">
+      <Filter>Presentation\UI\Rendering</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Presentation\UI\Hud\NametagVisibility.h"><Filter>Presentation\UI\Hud</Filter></ClInclude>
+    <ClInclude Include="Presentation\Visibility\StaticBoxTree.h"><Filter>Presentation\Visibility</Filter></ClInclude>
+    <ClInclude Include="Presentation\Visibility\WallOcclusion.h"><Filter>Presentation\Visibility</Filter></ClInclude>
+    <ClCompile Include="Presentation\UI\Hud\NametagVisibility.cpp"><Filter>Presentation\UI\Hud</Filter></ClCompile>
+    <ClCompile Include="Presentation\Visibility\StaticBoxTree.cpp"><Filter>Presentation\Visibility</Filter></ClCompile>
+    <ClCompile Include="Presentation\Visibility\WallOcclusion.cpp"><Filter>Presentation\Visibility</Filter></ClCompile>
+  </ItemGroup>
+</Project>

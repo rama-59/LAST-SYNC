@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="ヘッダー ファイル" />
+    <Filter Include="ソース ファイル" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Input\PlayerCommand.h"><Filter>ヘッダー ファイル\Input</Filter></ClInclude>
+    <ClInclude Include="Network\ChatSerializer.h"><Filter>ヘッダー ファイル\Network</Filter></ClInclude>
+    <ClInclude Include="Network\CombatEventSerializer.h"><Filter>ヘッダー ファイル\Network</Filter></ClInclude>
+    <ClInclude Include="Network\PlayerCommandSerializer.h"><Filter>ヘッダー ファイル\Network</Filter></ClInclude>
+    <ClInclude Include="Network\ProjectileSerializer.h"><Filter>ヘッダー ファイル\Network</Filter></ClInclude>
+    <ClInclude Include="Network\SnapshotSerializer.h"><Filter>ヘッダー ファイル\Network</Filter></ClInclude>
+    <ClInclude Include="Network\SnapshotStream.h"><Filter>ヘッダー ファイル\Network</Filter></ClInclude>
+    <ClInclude Include="Network\ScoreboardStream.h"><Filter>ヘッダー ファイル\Network</Filter></ClInclude>
+    <ClInclude Include="Network\MatchStatus.h"><Filter>ヘッダー ファイル\Network</Filter></ClInclude>
+    <ClInclude Include="Physics\PlayerBody.h"><Filter>ヘッダー ファイル\Physics</Filter></ClInclude>
+    <ClInclude Include="Physics\StaticFieldCollision.h"><Filter>ヘッダー ファイル\Physics</Filter></ClInclude>
+    <ClInclude Include="Settings\PlayerBodySettingsSerializer.h"><Filter>ヘッダー ファイル\Settings</Filter></ClInclude>
+    <ClInclude Include="World\AmmoTuning.h"><Filter>ヘッダー ファイル\World</Filter></ClInclude>
+    <ClInclude Include="World\GameCollisionLayers.h"><Filter>ヘッダー ファイル\World</Filter></ClInclude>
+    <ClInclude Include="World\LagCompensation.h"><Filter>ヘッダー ファイル\World</Filter></ClInclude>
+    <ClInclude Include="World\MatchTuning.h"><Filter>ヘッダー ファイル\World</Filter></ClInclude>
+    <ClInclude Include="World\PlayerHistory.h"><Filter>ヘッダー ファイル\World</Filter></ClInclude>
+    <ClInclude Include="World\PlayerState.h"><Filter>ヘッダー ファイル\World</Filter></ClInclude>
+    <ClInclude Include="World\PlayerStateComponent.h"><Filter>ヘッダー ファイル\World</Filter></ClInclude>
+    <ClInclude Include="World\PlayerStateSnapshot.h"><Filter>ヘッダー ファイル\World</Filter></ClInclude>
+    <ClInclude Include="World\ProjectileTuning.h"><Filter>ヘッダー ファイル\World</Filter></ClInclude>
+    <ClInclude Include="World\ServerProjectile.h"><Filter>ヘッダー ファイル\World</Filter></ClInclude>
+    <ClInclude Include="World\Simulation.h"><Filter>ヘッダー ファイル\World</Filter></ClInclude>
+    <ClInclude Include="World\SpawnPoint.h"><Filter>ヘッダー ファイル\World</Filter></ClInclude>
+    <ClInclude Include="World\WorldSnapshot.h"><Filter>ヘッダー ファイル\World</Filter></ClInclude>
+    <ClInclude Include="World\WorldSnapshotBuilder.h"><Filter>ヘッダー ファイル\World</Filter></ClInclude>
+    <ClInclude Include="World\Map\MapData.h"><Filter>ヘッダー ファイル\World\Map</Filter></ClInclude>
+    <ClInclude Include="World\Map\MapDataSerializer.h"><Filter>ヘッダー ファイル\World\Map</Filter></ClInclude>
+  <ClInclude Include="World\PlayerPresentation.h"><Filter>World</Filter></ClInclude></ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Network\ChatSerializer.cpp"><Filter>ソース ファイル\Network</Filter></ClCompile>
+    <ClCompile Include="Network\CombatEventSerializer.cpp"><Filter>ソース ファイル\Network</Filter></ClCompile>
+    <ClCompile Include="Network\PlayerCommandSerializer.cpp"><Filter>ソース ファイル\Network</Filter></ClCompile>
+    <ClCompile Include="Network\ProjectileSerializer.cpp"><Filter>ソース ファイル\Network</Filter></ClCompile>
+    <ClCompile Include="Network\SnapshotSerializer.cpp"><Filter>ソース ファイル\Network</Filter></ClCompile>
+    <ClCompile Include="Network\SnapshotStream.cpp"><Filter>ソース ファイル\Network</Filter></ClCompile>
+    <ClCompile Include="Network\ScoreboardStream.cpp"><Filter>ソース ファイル\Network</Filter></ClCompile>
+    <ClCompile Include="Physics\PlayerBody.cpp"><Filter>ソース ファイル\Physics</Filter></ClCompile>
+    <ClCompile Include="Physics\StaticFieldCollision.cpp"><Filter>ソース ファイル\Physics</Filter></ClCompile>
+    <ClCompile Include="Settings\PlayerBodySettingsSerializer.cpp"><Filter>ソース ファイル\Settings</Filter></ClCompile>
+    <ClCompile Include="World\LagCompensation.cpp"><Filter>ソース ファイル\World</Filter></ClCompile>
+    <ClCompile Include="World\GameCollisionLayers.cpp"><Filter>ソース ファイル\World</Filter></ClCompile>
+    <ClCompile Include="World\PlayerHistory.cpp"><Filter>ソース ファイル\World</Filter></ClCompile>
+    <ClCompile Include="World\PlayerStateComponent.cpp"><Filter>ソース ファイル\World</Filter></ClCompile>
+    <ClCompile Include="World\Simulation.cpp"><Filter>ソース ファイル\World</Filter></ClCompile>
+    <ClCompile Include="World\WorldSnapshotBuilder.cpp"><Filter>ソース ファイル\World</Filter></ClCompile>
+    <ClCompile Include="World\Map\MapData.cpp"><Filter>ソース ファイル\World\Map</Filter></ClCompile>
+    <ClCompile Include="World\Map\MapDataSerializer.cpp"><Filter>ソース ファイル\World\Map</Filter></ClCompile>
+  </ItemGroup>
+</Project>

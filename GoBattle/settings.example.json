@@ -1,0 +1,7 @@
+{
+  "snapshot_interval_ticks": 3,
+  "remote_interpolation_delay_ms": 100,
+  "remote_correction_speed": 2.5,
+  "max_rewind_ms": 250,
+  "rewind_warning_tolerance_ms": 100
+}

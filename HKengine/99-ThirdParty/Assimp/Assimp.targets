@@ -1,0 +1,36 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- DLLに依存しないよう、AssimpとzlibをHKengine.libにまとめます。 -->
+  <PropertyGroup>
+    <AssimpSource>$(MSBuildThisFileDirectory)assimp-5.2.5-source.zip</AssimpSource>
+    <AssimpRoot>$(ProjectDir)..\Artifacts\Assimp\$(PlatformToolset)\$(Configuration)</AssimpRoot>
+    <AssimpCMake>$(VSInstallDir)Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe</AssimpCMake>
+    <AssimpCMake Condition="!Exists('$(AssimpCMake)')">cmake.exe</AssimpCMake>
+    <AssimpGenerator Condition="'$(VisualStudioVersion)'=='17.0'">Visual Studio 17 2022</AssimpGenerator>
+    <AssimpGenerator Condition="'$(VisualStudioVersion)'=='18.0'">Visual Studio 18 2026</AssimpGenerator>
+    <AssimpSuffix Condition="'$(Configuration)'=='Debug'">d</AssimpSuffix>
+    <AssimpLib>$(AssimpRoot)\build\lib\$(Configuration)\assimp-static$(AssimpSuffix).lib</AssimpLib>
+    <AssimpZlib>$(AssimpRoot)\build\contrib\zlib\$(Configuration)\zlibstatic$(AssimpSuffix).lib</AssimpZlib>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <Lib>
+      <AdditionalDependencies>$(AssimpLib);$(AssimpZlib);%(AdditionalDependencies)</AdditionalDependencies>
+    </Lib>
+  </ItemDefinitionGroup>
+  <!-- 初回と依存元の変更時のみ、同梱ソースから現在のツールセットでビルドします。 -->
+  <Target Name="BuildStaticAssimp" BeforeTargets="Lib"
+          Inputs="$(AssimpSource);$(MSBuildThisFileFullPath)"
+          Outputs="$(AssimpLib);$(AssimpZlib)">
+    <Unzip SourceFiles="$(AssimpSource)" DestinationFolder="$(AssimpRoot)\src" />
+    <PropertyGroup>
+      <AssimpOptions>-Wno-dev -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DCMAKE_POLICY_DEFAULT_CMP0091=NEW</AssimpOptions>
+      <AssimpOptions>$(AssimpOptions) &quot;-DCMAKE_MSVC_RUNTIME_LIBRARY=MultiThreaded$&lt;$&lt;CONFIG:Debug&gt;:Debug&gt;&quot;</AssimpOptions>
+      <AssimpOptions>$(AssimpOptions) -DBUILD_SHARED_LIBS=OFF -DLIBRARY_SUFFIX=-static -DASSIMP_BUILD_ZLIB=ON</AssimpOptions>
+      <AssimpOptions>$(AssimpOptions) -DASSIMP_BUILD_TESTS=OFF -DASSIMP_BUILD_ASSIMP_TOOLS=OFF -DASSIMP_INSTALL=OFF -DASSIMP_IGNORE_GIT_HASH=ON -DASSIMP_NO_EXPORT=ON</AssimpOptions>
+    </PropertyGroup>
+    <Exec Command="&quot;$(AssimpCMake)&quot; -S &quot;$(AssimpRoot)\src&quot; -B &quot;$(AssimpRoot)\build&quot; -G &quot;$(AssimpGenerator)&quot; -A x64 -T $(PlatformToolset) $(AssimpOptions)" />
+    <MSBuild Projects="$(AssimpRoot)\build\code\assimp.vcxproj"
+             RemoveProperties="OutDir;IntDir;SolutionDir;ForceImportBeforeCppTargets;ForceImportAfterCppTargets;TargetName;TargetExt"
+             Properties="Configuration=$(Configuration);Platform=x64;BuildingInsideVisualStudio=false;BuildProjectReferences=true;CL_MPCount=5" />
+    <Touch Files="$(AssimpLib);$(AssimpZlib)" />
+  </Target>
+</Project>

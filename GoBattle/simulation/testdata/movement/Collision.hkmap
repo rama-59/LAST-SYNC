@@ -1,0 +1,11 @@
+HKMAP 5
+map_name "Go compatibility collision fixture"
+lighting 0 -1 0 1 1 1 1 1 1 1 0.2 32 1 1
+object "Floor" Box 0 -0.5 0 0 0 0 40 1 40 1 1 1 1 "" 1 0 0 0 0.5 0.5 0.5
+object "Ramp" Box 4 0 0 0 0 20 8 1 5 1 1 1 1 "" 1 0 0 0 0.5 0.5 0.5
+object "Rotated wall" Box 0 2 5 0 35 0 8 4 1 1 1 1 0 "" 1 0 0 0 0.5 0.5 0.5
+object "Ceiling" Box -4 3 0 0 0 0 4 1 4 1 1 1 0 "" 1 0 0 0 0.5 0.5 0.5
+object "Decoration" Box 0 2 0 0 0 0 1 1 1 1 1 1 0 "" 0 0 0 0 0.5 0.5 0.5
+object "Offset collision" Model 6 1 5 0 25 0 1 1 1 1 1 1 0 "synthetic-model.obj" 1 1 0 0 0.8 1 0.8
+object "Spawn1" PlayerSpawn 0 1.1 0 0 0 0 1 1 1 1 1 1 0 "" 0 0 0 0 0.5 0.5 0.5
+object "Spawn2" PlayerSpawn -4 1.1 0 0 0 0 1 1 1 1 1 1 0 "" 0 0 0 0 0.5 0.5 0.5
